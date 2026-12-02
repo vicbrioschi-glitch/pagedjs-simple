@@ -80,8 +80,7 @@ th, td {
   background: var(--color-links);    /* try: black, #0057ff */
   border: 2px solid white;
   border-radius: 50%;                /* round. try: 0 (square), 50% 50% 50% 0 (drop) */
-  box-shadow: 0 1px 3px rgb(0 0 0 / 0.4);
-  print-color-adjust: exact;         /* keep the color when printing */
+  print-color-adjust: exact;        /* keep the color when printing */
   transition: width 0.15s, height 0.15s;
 }
 
@@ -110,6 +109,11 @@ th, td {
   .map-container{
     width: 100%;
     min-height: 75vh;
+  }
+
+  /* shadow under the markers: on screen only (on paper it prints as a grey square) */
+  .school-marker {
+    box-shadow: 0 1px 3px rgb(0 0 0 / 0.4);
   }
   
 }
