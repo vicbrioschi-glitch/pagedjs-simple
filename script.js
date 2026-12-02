@@ -6,7 +6,8 @@
 // Are we in print preview? Yes if the address ends with ?print
 const printPreview = location.search.includes("print");
 
-start();
+// map.js waits for contentReady before drawing the map
+window.contentReady = start();
 
 async function start() {
   await loadContent();
