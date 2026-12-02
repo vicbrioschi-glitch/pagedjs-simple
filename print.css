@@ -111,3 +111,12 @@ table, img, .item {
 /* Footnotes: write <span class="note">…</span> in your text
 .note { float: footnote; }
 */
+
+
+/* 9. THE MAP ───────────────────────────────────────────── */
+
+.map-container {
+  break-before: page;  /* the map starts on a new page */
+  height: 150mm;       /* must fit in the page: A5 is 210mm high, minus 2 × 20mm margins */
+  min-height: 0;       /* cancels the 75vh of the web version (style.css) */
+}
