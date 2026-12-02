@@ -109,8 +109,20 @@ function jsonToHTML(items) {
   for (const item of items) {
     html += `
       <article class="item">
-        <h3>${item.title}</h3>
-        <p>${item.text}</p>
+        <h3>${item.pays}</h3>
+        <p>${item.ville}</p>
+        <p>${item.nomécole}</p>
+        <p>${item.complémentnomécole}</p>
+        <p>${item.filières}</p>
+        <p>${item.nombredeplacessemestre}</p>
+        <p>${item.commentairesOUT}</p>
+
+        <p>${item.adresse}</p>
+        <p>${item.mailrelationsinternationnals}</p>
+        <p>${item.responsable}</p>
+        <p>${item.téléphone}</p>
+        <p>${item.urlerasmus}</p>
+        <p>${item.urlsiteécole}</p>
       </article>`;
   }
   return html;

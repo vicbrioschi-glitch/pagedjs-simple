@@ -1,18 +1,2794 @@
 [
   {
-    "title": "Lorem ipsum",
-    "text": "Dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore."
+    "pays": "Allemagne",
+    "ville": "Berlin",
+    "nomécole": "Kunsthochschule BerlinWeissensee, Hochschule für Gestaltung",
+    "complémentnomécole": "",
+    "filières": "Fashion",
+    "nombredeplacessemestre":"2 BA / MA",
+    "commentairesOUT":"",
+    "fillière" : [
+      {
+       "BA AV" : "Paintings/Sculpture/Stage and Costume Design",
+       "BA CV" : "Visual Communication",
+       "BA Design Produit, Mode, Bij & acc" : "Fashion Design/Textile and Surface Design (Product Design)",
+       "MASTER AV" : "(Paintings/Sculpture/Stage and Costume Design", 
+       "MA Espace & Comm (CV-AI)" : "Visual Communication", 
+       "MA Bijou Mode Accessoire" : "Fashion Design/Textile and Surface Design (Product Design)"
+      }
+    ],
+    "latitude": "52.571984",
+    "longitude": "13.398668",
+    "adresse": "Bühringstraße 20, 13086 Berlin-Bezirk Pankow, Allemagne",
+    "mailrelationsinternationnals": "international@kh-berlin.de",
+    "responsable": "Leoni Adams",
+    "téléphone": "+49 30 47705-232",
+    "urlerasmus": "https://kh-berlin.de/studium/internationales/outgoing-students-ins-ausland",
+    "urlsiteécole":"https://kh-berlin.de/"
+  },
+
+  {
+    "pays": "Allemagne",
+    "ville": "Berlin",
+    "nomécole": "Berlin International University of Applied Sciences",
+    "complémentnomécole": "ex-BAU",
+    "filières": "Interior design",
+    "nombredeplacessemestre":"2 BA / MA",
+    "commentairesOUT":"fin 2018 : changement de nom (ex-BAU)",
+    "fillière" : [
+      {
+       "BA AI" : "Interior Design",
+       "MA Architecture Intérieure" : "Interior Design"
+      }
+    ],
+    "latitude": "52,51595° N",
+    "longitude": "13,328° E",
+    "adresse": "Salzufer 6, 10587 Berlin-Bezirk Charlottenburg-Wilmersdorf, Allemagne",
+    "mailrelationsinternationnals": "admissions@whitecliffe.de",
+    "responsable": "",
+    "téléphone": "+49 30 8105 8080",
+    "urlerasmus": "https://whitecliffe.de/en/admissions/international/",
+    "urlsiteécole":"https://whitecliffe.de/en/"
+  },
+
+  {
+    "pays": "Allemagne",
+    "ville": "Bremen",
+    "nomécole": "Hochschule für Künste Bremen",
+    "complémentnomécole": "",
+    "filières": "Art & Design",
+    "nombredeplacessemestre":"2 BA / MA",
+    "commentairesOUT":"",
+    "fillière" : [
+      {
+       "BA AV" : "Fine Arts",
+       "BA CV" : "Digital Medias",
+       "BA Design Produit, Mode, Bij & acc" : "Integrated Design",
+       "MASTER AV" : "Fine Arts (Meisterschülerstudieren)",
+       "MA Media Design" : "Digital Medias",
+       "MA Espace & Comm (CV-AI)" : "Digital Medias",
+       "MA Bijou Mode Accessoire" : "Integrated Design"
+      }
+    ],
+    "latitude": "53.0975047",
+    "longitude": "8.7693755",
+    "adresse": "Am Speicher XI 8, 28217 Bremen-Walle, Allemagne",
+    "mailrelationsinternationnals": "bureau-international@hfk-bremen.de",
+    "responsable": "Susanne Schäfer & Anke Schmidt",
+    "téléphone": "Susanne Schäfer : +49 421 9595-1040 et Anke Schmidt : +49 421 9595-1042",
+    "urlerasmus": "https://www.hfk-bremen.de/de/ueber-die-hochschule/internationales",
+    "urlsiteécole":"https://www.hfk-bremen.de/en"
+  },
+
+  {
+    "pays": "Allemagne",
+    "ville": "Halle",
+    "nomécole": "Burg Giebichenstein Kunsthochschule Halle",
+    "complémentnomécole": "",
+    "filières": "Art & Design",
+    "nombredeplacessemestre":"2 BA / 1 MA",
+    "commentairesOUT":"Attention ! Pour l'architecture d'intérieur et la communication visuelle (BA), les échanges ne peuvent avoir lieu qu'à partir du S4. ",
+    "fillière" : [
+      {
+       "BA AV" : "Image Space Object Glass/ Drawing and Printmaking / Painting/ Figure /Sculpture/ Metal / Sculpture / Ceramics / Time based Arts/ Textile Arts/ BA Art Education",
+       "BA CV" : "Communication Design / Book Art ",
+       "BA Design Produit, Mode, Bij & acc" : "Fashion Design / Textile Design / Jewellery / Product Design (Ceramics and Glass) ",
+       "BA AI" : "Interior Architecture and Furniture and Interior Design ",
+       "MASTER AV" : "Fine Arts/ Paintings / Graphics / Sculpture / Metal / Ceramics / Glass",
+       "MA Media Design" : "Media Art",
+       "MA Espace & Comm (CV-AI)" : "Book Art ",
+       "MA Architecture Intérieur" : "Interior Architecture and Furniture and Interior Design ",
+       "MA Bijou Mode Accessoire" : "Textiles, Jewellery"
+      }
+    ],
+    "latitude": "51,48451 °N",
+    "longitude": "11,9666 °E",
+    "adresse": "Neuwerk 7, 06108 Halle (Saale), Allemagne",
+    "mailrelationsinternationnals": "steindorf@burg-halle.de",
+    "responsable": "Johanna Steindorf, Ph.D.",
+    "téléphone": "+49 (0)345 7751-555",
+    "urlerasmus": "https://www.burg-halle.de/hochschule/studium/international-office",
+    "urlsiteécole":"https://www.burg-halle.de/"
+  }, 
+
+  {
+    "pays": "Allemagne",
+    "ville": "Hamburg",
+    "nomécole": "Hochschule für Angewandte Wissenschaften Hamburg",
+    "complémentnomécole": "HAW - Hamburg University of Applied Sciences",
+    "filières": "Design",
+    "nombredeplacessemestre":"2 BA / MA",
+    "commentairesOUT":"",
+    "fillière" : [
+      {
+       "BA CV" : "Illustration / Communication Design",
+       "BA Design Produit, Mode, Bij & acc" : "Fashion Costume Textile Product Design",
+       "MA Media Design" : "Illustration / Sounds Visions Games",
+       "MA Espace & Comm (CV-AI)" : "Communication Design",
+       "MA Bijou Mode Accessoire" : "Fashion Costume Textile Product Design"
+      }
+    ],
+    "latitude": "53.556147",
+    "longitude": "10.021489",
+    "adresse": "Berliner Tor 5, 20099 Hamburg, Allemagne",
+    "mailrelationsinternationnals": "jenny.kahler@haw-hamburg.de",
+    "responsable": "Jenny Kahler",
+    "téléphone": "+49 40 219 04-2420",
+    "urlerasmus": "https://www.haw-hamburg.de/international/internationale-studierende/",
+    "urlsiteécole":"https://www.haw-hamburg.de/"
+  },
+
+  {
+    "pays": "Allemagne",
+    "ville": "Kiel",
+    "nomécole": "Muthesius Kunsthochschule",
+    "complémentnomécole": "",
+    "filières": "Design",
+    "nombredeplacessemestre":"2 BA / MA",
+    "commentairesOUT":"",
+    "fillière" : [
+      {
+       "BA AI" : "Scenography/Interior Design ",
+       "MA Architecture Intérieure" : "Spatial Strategies"
+      }
+    ],
+    "latitude": "54,3233° N",
+    "longitude": "10,1394° E",
+    "adresse": " Legienstraße 35, 24103 Kiel, Allemagne",
+    "mailrelationsinternationnals": "fernweh@muthesius.de",
+    "responsable": "Maud Zieschang",
+    "téléphone": "+49/(0)431 / 5198 – 501",
+    "urlerasmus": "https://fernweh.muthesius-kunsthochschule.de/erasmus/",
+    "urlsiteécole":"https://muthesius-kunsthochschule.de/"
+  }, 
+
+  {
+    "pays": "Allemagne",
+    "ville": "Leipzig",
+    "nomécole": "Hochschule für Grafik und Buchkunst Leipzig",
+    "complémentnomécole": "Academy of Visual Arts",
+    "filières": "A & D",
+    "nombredeplacessemestre": "2 BA / MA",
+    "commentairesOUT": "",
+    "fillière": [
+      {
+        "BA AV": "Painting/ Printmaking / photography / MediaArt",
+        "BA CV": "Graphic Design / Book Design"
+      }
+    ],
+    "latitude": "51,3332° N",
+    "longitude": "12,3680° E ",
+    "adresse": "Wächterstraße 11, 04107 Leipzig, Allemagne",
+    "mailrelationsinternationnals": "international@hgb-leipzig.de",
+    "responsable": "Ivonne Stefanski",
+    "téléphone": "+49 341 2135-155",
+    "urlerasmus": "https://www.hgb-leipzig.de/studium/internationales/",
+    "urlsiteécole": "https://www.hgb-leipzig.de/"
   },
   {
-    "title": "Consectetur",
-    "text": "Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip."
+    "pays": "Allemagne",
+    "ville": "Pforzheim",
+    "nomécole": "Hochschule Pforzheim",
+    "complémentnomécole": "Pforzheim University Of Applied Sciences",
+    "filières": "Fine Arts",
+    "nombredeplacessemestre": "2 BA / 1 MA",
+    "commentairesOUT": "",
+    "fillière": [
+      {
+        "BA CV": "Communicat ion Design",
+        "BA Design Produit, Mode, Bij & acc": "Jewellery Design/ Accessory Design/ Industrial Design/ Fashion Design"
+      }
+    ],
+    "latitude": "48,87837° N",
+    "longitude": "8,71653° E",
+    "adresse": "Tiefenbronner Str. 65, 75175 Pforzheim, Allemagne",
+    "mailrelationsinternationnals": "incoming@hs-pforzheim.de",
+    "responsable": "Meike Schwarz",
+    "téléphone": "+49-7231-28-6147",
+    "urlerasmus": "https://www.hs-pforzheim.de/en/international/erasmus_programm",
+    "urlsiteécole": "https://www.hs-pforzheim.de/en/"
   },
   {
-    "title": "Sed do eiusmod",
-    "text": "Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore."
+    "pays": "Allemagne",
+    "ville": "Stuttgart",
+    "nomécole": "Staatliche Akademie der Bildenden Künste Stuttgart",
+    "complémentnomécole": "",
+    "filières": "Industrial / product design",
+    "nombredeplacessemestre": "1 BA or MA",
+    "commentairesOUT": "",
+    "fillière": [
+      {
+        "BA AV": "Fine arts",
+        "BA CV": "CV",
+        "BA Design Produit, Mode, Bij & acc": "Industrial and Product Design / Textile Design/ Stage and Costume Design",
+        "BA AI": "Architecture",
+        "MASTER AV": "Fine arts",
+        "MA Espace & Comm (CV-AI)": "CV",
+        "MA Architecture Intérieure": "Architecture",
+        "MA Bijou Mode Accessoire": "Industrial and Product Design"
+      }
+    ],
+    "latitude": "48.79997",
+    "longitude": "9.18687",
+    "adresse": "Am Weißenhof 1, 70191 Nord, Allemagne",
+    "mailrelationsinternationnals": "international@abk-stuttgart.de",
+    "responsable": "International Office",
+    "téléphone": "+49 711 28440-153",
+    "urlerasmus": "https://www.abk-stuttgart.de/international/foerderprogramme/internationale-partnerschaften/",
+    "urlsiteécole": "https://www.abk-stuttgart.de/"
   },
   {
-    "title": "Ut labore",
-    "text": "Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt."
+    "pays": "Allemagne",
+    "ville": "Stuttgart",
+    "nomécole": "Merz Akademie - Hochschule für Gestaltung Stuttgart",
+    "complémentnomécole": "",
+    "filières": "A & D including visual communication, new media, crossmedia publishing and film and video",
+    "nombredeplacessemestre": "2 BA (no MA OUT of HEAD this year 22-23)",
+    "commentairesOUT": "",
+    "fillière": [
+      {
+        "BA CV": "Communicat ion Design / BA Design, Art and Media",
+        "Cinéma": "Cinéma",
+        "MA Media Design": "Interdiscipli nary Media and Theory"
+      }
+    ],
+    "latitude": "48,7758° N",
+    "longitude": "9,1777° E",
+    "adresse": "Teckstraße 58, 70190 Stuttgart Ost, Allemagne",
+    "mailrelationsinternationnals": "international.office@merz-akademie.de",
+    "responsable": "Birgit Haasen",
+    "téléphone": "+49 711 26866-47",
+    "urlerasmus": "https://www.merz-akademie.de/international-office/#incomings",
+    "urlsiteécole": "https://www.merz-akademie.de/"
+  },
+  {
+    "pays": "Allemagne",
+    "ville": "Trier",
+    "nomécole": "Hochschule Trier",
+    "complémentnomécole": "",
+    "filières": "A & D",
+    "nombredeplacessemestre": "2 BA / MA",
+    "commentairesOUT": "",
+    "fillière": [
+      {
+        "BA CV": "Communicat ion Design",
+        "BA Design Produit, Mode, Bij & acc": "Fashion Design/ Gemstones and Jewellery",
+        "BA AI": "Architecture / Interior Design",
+        "MA Media Design": "Intermedia Design",
+        "MA Espace & Comm (CV-AI)": "Communicat ion Desig",
+        "MA Architecture Intérieure": "Architecture / Interior Design",
+        "MA Bijou Mode Accessoire": "Fashion Design/ Gemstones and Jewellery"
+      }
+    ],
+    "latitude": "49,7612° N",
+    "longitude": "6,6633° E",
+    "adresse": "Schneidershof, 54293 Trier, Allemagne",
+    "mailrelationsinternationnals": "international@hochschule-trier.de",
+    "responsable": "Christoph Lex",
+    "téléphone": "+49 651 8103-515",
+    "urlerasmus": "https://www.hochschule-trier.de/hauptcampus/international",
+    "urlsiteécole": "https://www.hochschule-trier.de/"
+  },
+  {
+    "pays": "Allemagne",
+    "ville": "Weimar",
+    "nomécole": "Bauhaus-Universität Weimar",
+    "complémentnomécole": "",
+    "filières": "Visual Communication, Fashion, Interior Design, Jewellery Fine arts",
+    "nombredeplacessemestre": "2 BA / MA",
+    "commentairesOUT": "",
+    "fillière": [
+      {
+        "BA AV": "Fine Arts Media Art",
+        "BA CV": "Media Design / Visual Communicat ion",
+        "BA Design Produit, Mode, Bij & acc": "Product Design",
+        "MASTER AV": "Public Art and New Artistic Strategies",
+        "MA Media Design": "Media Art and Design",
+        "MA Espace & Comm (CV-AI)": "Visual Communicat ion",
+        "MA Bijou Mode Accessoire": "Product Design"
+      }
+    ],
+    "latitude": "",
+    "longitude": "",
+    "adresse": "Geschwister-Scholl-Straße 8/15, 99423 Weimar, Allemagne",
+    "mailrelationsinternationnals": "",
+    "responsable": "",
+    "téléphone": "",
+    "urlerasmus": "",
+    "urlsiteécole": ""
+  },
+  {
+    "pays": "Autriche",
+    "ville": "Linz",
+    "nomécole": "Universität für Künstlerische und Industrielle Gestaltung Linz",
+    "complémentnomécole": "University of Art & Design",
+    "filières": "Fine Arts & Design (only fashion and product & industrial design)",
+    "nombredeplacessemestre": "2 BA / MA",
+    "commentairesOUT": "",
+    "fillière": [
+      {
+        "BA AV": "Fine Arts/ Sculptural Conception and Ceramics",
+        "BA CV": "(Graphic Design)",
+        "BA Design Produit, Mode, Bij & acc": "Textile Design/ Industrial Design",
+        "BA AI": "(AI)",
+        "MASTER AV": "Sculptural Conceptions / Ceramic",
+        "MA Media Design": "(Interface Culture/ Media Culture and Art Theories/ Media Design)",
+        "MA Espace & Comm (CV-AI)": "(Visual Communicat ion)",
+        "MA Architecture Intérieure": "(Interior Architecture)",
+        "MA Bijou Mode Accessoire": "Textile Design/ Industrial"
+      }
+    ],
+    "latitude": "",
+    "longitude": "",
+    "adresse": "",
+    "mailrelationsinternationnals": "",
+    "responsable": "",
+    "téléphone": "",
+    "urlerasmus": "",
+    "urlsiteécole": ""
+  },
+  {
+    "pays": "Autriche",
+    "ville": "Wien",
+    "nomécole": "Akademie der Bildenden Künste Wien",
+    "complémentnomécole": "AKBILD",
+    "filières": "A & D",
+    "nombredeplacessemestre": "2 BA / MA",
+    "commentairesOUT": "",
+    "fillière": [
+      {
+        "BA AV": "Fine Arts",
+        "BA AI": "Architecture",
+        "MA Architecture Intérieure": "Architecture"
+      }
+    ],
+    "latitude": "",
+    "longitude": "",
+    "adresse": "",
+    "mailrelationsinternationnals": "",
+    "responsable": "",
+    "téléphone": "",
+    "urlerasmus": "",
+    "urlsiteécole": ""
+  },
+  {
+    "pays": "Belgique",
+    "ville": "Antwerp",
+    "nomécole": "Universiteit Antwerpen",
+    "complémentnomécole": "",
+    "filières": "AI",
+    "nombredeplacessemestre": "2 BA",
+    "commentairesOUT": "",
+    "fillière": [
+      {
+        "BA AI": "Interior Design",
+        "MA Architecture Intérieure": "(AI)"
+      }
+    ],
+    "latitude": "",
+    "longitude": "",
+    "adresse": "",
+    "mailrelationsinternationnals": "",
+    "responsable": "",
+    "téléphone": "",
+    "urlerasmus": "",
+    "urlsiteécole": ""
+  },
+  {
+    "pays": "Belgique",
+    "ville": "Antwerp",
+    "nomécole": "Artesis - Plantijn Hogeschool Antwerpen (Royal Academy of Fine Arts Antwerp)",
+    "complémentnomécole": "ARTESIS",
+    "filières": "Arts (All but Fashion)",
+    "nombredeplacessemestre": "2 BA / MA",
+    "commentairesOUT": "",
+    "fillière": [
+      {
+        "BA AV": "Fine Arts in Situ/ Painting/ PrintMaking / Sculpture/ Photography",
+        "BA CV": "Graphic Design",
+        "BA Design Produit, Mode, Bij & acc": "Jewellery Design / Costume Design (Fashion but not for exchange students)",
+        "MASTER AV": "Fine Arts in Situ, Painting, PrintMaking, Sculpture, Photography",
+        "MA Espace & Comm (CV-AI)": "Graphic Design",
+        "MA Bijou Mode Accessoire": "Jewellery Design / Costume Design (Fashion but not for exchange students)"
+      }
+    ],
+    "latitude": "",
+    "longitude": "",
+    "adresse": "",
+    "mailrelationsinternationnals": "",
+    "responsable": "",
+    "téléphone": "",
+    "urlerasmus": "",
+    "urlsiteécole": ""
+  },
+  {
+    "pays": "Belgique",
+    "ville": "Brussels",
+    "nomécole": "Academie Royale des Beaux- Arts de Bruxelles - Ecole Superieure des Arts",
+    "complémentnomécole": "ARBA ESA",
+    "filières": "A & D : AV-CV- Mode-AI",
+    "nombredeplacessemestre": "2 BA / 1 MA",
+    "commentairesOUT": "",
+    "fillière": [
+      {
+        "BA AV": "Drawings/ Engraving/ Lithography/ Paintings/ Photography / Sculpture/ Serigraphy",
+        "BA CV": "CV/ Illustration",
+        "BA Design Produit, Mode, Bij & acc": "Textile Design / Tapisserie, Arts Textiles",
+        "BA AI": "Interior Design",
+        "MASTER AV": "Dessin/ Gravure/ Lithographie / Peinture/ Photographi e/ Sculpture/ Sérigraphie",
+        "MA Espace & Comm (CV-AI)": "lllustration",
+        "MA Architecture Intérieure": "AI",
+        "MA Bijou Mode Accessoire": "Design Textile/ Tapisserie, Arts Textiles"
+      }
+    ],
+    "latitude": "",
+    "longitude": "",
+    "adresse": "",
+    "mailrelationsinternationnals": "",
+    "responsable": "",
+    "téléphone": "",
+    "urlerasmus": "",
+    "urlsiteécole": ""
+  },
+  {
+    "pays": "Belgique",
+    "ville": "Brussels",
+    "nomécole": "Ecole Nationale Supérieure des Arts Visuels de la Cambre",
+    "complémentnomécole": "LA CAMBRE",
+    "filières": "A & D",
+    "nombredeplacessemestre": "2 BA / MA",
+    "commentairesOUT": "Il n'est pas possible d'aller en Stylisme et création de mode - dfilière non ouverte aux échanges.",
+    "fillière": [
+      {
+        "BA AV": "Céramique/ Dessin/ Gravure et image imprimée/ Peinture/ Photographi e/ Sculpture",
+        "BA CV": "CV/ Typographie / Design du livre et papier",
+        "BA Design Produit, Mode, Bij & acc": "Textile Design / Design Industriel",
+        "BA AI": "Architecture d'intérieur",
+        "Cinéma": "Cinéma d'Animation",
+        "MASTER AV": "Céramique/ Dessin/ Gravure et image imprimée/ Peinture/ Photographi e/ Sculpture",
+        "MA Espace & Comm (CV-AI)": "CV/ Typographie / Design du livre et papier",
+        "MA Architecture Intérieure": "Architecture d'intérieur",
+        "MA Bijou Mode Accessoire": "Design Textile/ Design Industriel/ Accessoires"
+      }
+    ],
+    "latitude": "",
+    "longitude": "",
+    "adresse": "",
+    "mailrelationsinternationnals": "",
+    "responsable": "",
+    "téléphone": "",
+    "urlerasmus": "",
+    "urlsiteécole": ""
+  },
+  {
+    "pays": "Belgique",
+    "ville": "Brussels",
+    "nomécole": "Ecole Supérieure des Arts Saint-Luc Bruxelles",
+    "complémentnomécole": "SAINT-LUC",
+    "filières": "A & D",
+    "nombredeplacessemestre": "2 BA / MA",
+    "commentairesOUT": "",
+    "fillière": [
+      {
+        "BA AV": "Medias Arts",
+        "BA CV": "Graphic Design and Publicity/ Illustration/ Comic Strip",
+        "BA AI": "Interior Design",
+        "MA Espace & Comm (CV-AI)": "Comic Strip",
+        "MA Architecture Intérieure": "Interior Design"
+      }
+    ],
+    "latitude": "",
+    "longitude": "",
+    "adresse": "",
+    "mailrelationsinternationnals": "",
+    "responsable": "",
+    "téléphone": "",
+    "urlerasmus": "",
+    "urlsiteécole": ""
+  },
+  {
+    "pays": "Belgique",
+    "ville": "Brussels",
+    "nomécole": "Ecole de Recherche Graphique",
+    "complémentnomécole": "ERG",
+    "filières": "A & D",
+    "nombredeplacessemestre": "2 BA / 1 MA",
+    "commentairesOUT": "",
+    "fillière": [
+      {
+        "BA AV": "Medias Arts/ Drawings/ Installation- Performance / Paintings/ Photograpy/ Sculpture/ Vidéo",
+        "BA CV": "Graphic Design/ Illustration/ Comic Strip/ Typography",
+        "Cinéma": "Animation",
+        "MA Architecture Intérieure": "Interior Design"
+      }
+    ],
+    "latitude": "",
+    "longitude": "",
+    "adresse": "",
+    "mailrelationsinternationnals": "",
+    "responsable": "",
+    "téléphone": "",
+    "urlerasmus": "",
+    "urlsiteécole": ""
+  },
+  {
+    "pays": "Belgique",
+    "ville": "Gent",
+    "nomécole": "Hogeschool Gent",
+    "complémentnomécole": "",
+    "filières": "Cinema & Fashion",
+    "nombredeplacessemestre": "2 BA / MA",
+    "commentairesOUT": "Cinema : Automne uniquement",
+    "fillière": [
+      {
+        "BA AV": "(Fine Arts (Drawing, Media Art, Painting, Sculpture, Performance , Installation)/ Photography )",
+        "BA CV": "(Graphic Design (Graphic Design, Printmaking, Illustration)/ Digital Design in Developpme nt)",
+        "BA Design Produit, Mode, Bij & acc": "Textile Design/ Fashion/Fash ion Technology",
+        "BA AI": "(AI)",
+        "Cinéma": "Film/ Animation",
+        "MASTER AV": "(Fine Arts (Drawing, Painting, Sculpture, Performance , Installation)/ Photography",
+        "MA Media Design": "(Digital Design in Developpme nt/ Fine Art (Media Art))",
+        "MA Espace & Comm (CV-AI)": "(Graphic Design)",
+        "MA Architecture Intérieure": "(Interior Design)",
+        "MA Bijou Mode Accessoire": "Textile Design/ Fashion"
+      }
+    ],
+    "latitude": "",
+    "longitude": "",
+    "adresse": "",
+    "mailrelationsinternationnals": "",
+    "responsable": "",
+    "téléphone": "",
+    "urlerasmus": "",
+    "urlsiteécole": ""
+  },
+  {
+    "pays": "Belgique",
+    "ville": "Brussels",
+    "nomécole": "KU Leuven",
+    "complémentnomécole": "Ku Leuven, Faculty of Architecture",
+    "filières": "AI",
+    "nombredeplacessemestre": "2 BA",
+    "commentairesOUT": "",
+    "fillière": [
+      {
+        "BA AI": "Architecture",
+        "MA Architecture Intérieure": "Architecture"
+      }
+    ],
+    "latitude": "",
+    "longitude": "",
+    "adresse": "",
+    "mailrelationsinternationnals": "",
+    "responsable": "",
+    "téléphone": "",
+    "urlerasmus": "",
+    "urlsiteécole": ""
+  },
+  {
+    "pays": "Belgique",
+    "ville": "Hasselt",
+    "nomécole": "PXL University of Applied Sciences and Arts",
+    "complémentnomécole": "PXL University of Applied Sciences and Arts",
+    "filières": "AV + Bijou ?",
+    "nombredeplacessemestre": "N/A",
+    "commentairesOUT": "",
+    "fillière": [
+      {
+        "BA AV": "Sculpture/ Installation art/ Ceramics/ Painting/ New Media",
+        "BA CV": "Graphic Design/ Illustration",
+        "BA Design Produit, Mode, Bij & acc": "Jewelry design and silversmithin g"
+      }
+    ],
+    "latitude": "",
+    "longitude": "",
+    "adresse": "",
+    "mailrelationsinternationnals": "",
+    "responsable": "",
+    "téléphone": "",
+    "urlerasmus": "",
+    "urlsiteécole": ""
+  },
+  {
+    "pays": "Brésil",
+    "ville": "Rio De Janeiro",
+    "nomécole": "Pontificia Universidade Católica do Rio de Janeiro",
+    "complémentnomécole": "PUC RIO",
+    "filières": "Product Design, Fashion Design, Visual Communication, and Digital Media.",
+    "nombredeplacessemestre": "3 BA/MA/sem ou / 6/yr",
+    "commentairesOUT": "",
+    "fillière": [
+      {
+        "BA CV": "Design (course 1 : CV, course 2 : Digital Media)",
+        "BA Design Produit, Mode, Bij & acc": "Design (course 3 : Fashion, course 4 : Product Design)",
+        "MA Media Design": "Design (course 1 : CV, course 2 : Digital Medias)",
+        "MA Bijou Mode Accessoire": "Design (course 3 : Fashion, course 4 : Product Design)"
+      }
+    ],
+    "latitude": "",
+    "longitude": "",
+    "adresse": "",
+    "mailrelationsinternationnals": "",
+    "responsable": "",
+    "téléphone": "",
+    "urlerasmus": "",
+    "urlsiteécole": ""
+  },
+  {
+    "pays": "Canada",
+    "ville": "Montreal, Quebec",
+    "nomécole": "Concordia University",
+    "complémentnomécole": "",
+    "filières": "Design",
+    "nombredeplacessemestre": "",
+    "commentairesOUT": "Semestre automne uniquement",
+    "fillière": [
+      {
+        "BA CV": "Design/ Computatio n Arts",
+        "BA Design Produit, Mode, Bij & acc": "Design/ Computatio n Arts",
+        "BA AI": "Design/ Computatio n Arts",
+        "BA Watch Design": "Design/ Computatio n Arts"
+      }
+    ],
+    "latitude": "",
+    "longitude": "",
+    "adresse": "",
+    "mailrelationsinternationnals": "",
+    "responsable": "",
+    "téléphone": "",
+    "urlerasmus": "",
+    "urlsiteécole": ""
+  },
+  {
+    "pays": "Canada",
+    "ville": "Montreal, Quebec",
+    "nomécole": "Université du Québec à Montréal (UQAM)",
+    "complémentnomécole": "UQAM",
+    "filières": "A & D sauf Fashion",
+    "nombredeplacessemestre": "8",
+    "commentairesOUT": "",
+    "fillière": [
+      {
+        "BA AV": "Visual Arts and Artistic Practice/ Visual and Media Arts",
+        "BA CV": "Graphic Design",
+        "BA Design Produit, Mode, Bij & acc": "(Fashion Design and Management )",
+        "BA AI": "Environment al design",
+        "Cinéma": "Cinéma/ Télévision",
+        "MASTER AV": "Visual and Media Arts/ Research- creation in experimenta l media",
+        "MA Media Design": "Video games and gamification",
+        "MA Espace & Comm (CV-AI)": "Event Design",
+        "MA Architecture Intérieure": "Environment al design"
+      }
+    ],
+    "latitude": "",
+    "longitude": "",
+    "adresse": "",
+    "mailrelationsinternationnals": "",
+    "responsable": "",
+    "téléphone": "",
+    "urlerasmus": "",
+    "urlsiteécole": ""
+  },
+  {
+    "pays": "Canada",
+    "ville": "Montreal, Quebec",
+    "nomécole": "Université de Montréal",
+    "complémentnomécole": "UdeM",
+    "filières": "Desgin Produit",
+    "nombredeplacessemestre": "1 étudiant-e-x- s par semestre.",
+    "commentairesOUT": "Semestre automne uniquement",
+    "fillière": [
+      {
+        "BA Design Produit, Mode, Bij & acc": "Design Industriel (SA uniquement )"
+      }
+    ],
+    "latitude": "",
+    "longitude": "",
+    "adresse": "",
+    "mailrelationsinternationnals": "",
+    "responsable": "",
+    "téléphone": "",
+    "urlerasmus": "",
+    "urlsiteécole": ""
+  },
+  {
+    "pays": "Chili",
+    "ville": "Santiago",
+    "nomécole": "Universidad del Desarrollo",
+    "complémentnomécole": "",
+    "filières": "A & D",
+    "nombredeplacessemestre": "4 BA/MA par an pour 1 semestre",
+    "commentairesOUT": "",
+    "fillière": [
+      {
+        "BA CV": "Graphic Design",
+        "BA Design Produit, Mode, Bij & acc": "Fashion Design and Managemen t",
+        "BA AI": "Architecture in Sustainable Design and Construction",
+        "Cinéma": "Cinéma",
+        "MA Media Design": "Digital Interaction Design",
+        "MA Espace & Comm (CV-AI)": "Graphic Design",
+        "MA Architecture Intérieure": "Architecture",
+        "MA Bijou Mode Accessoire": "Fashion Design and Managemen t/ Environment al design"
+      }
+    ],
+    "latitude": "",
+    "longitude": "",
+    "adresse": "",
+    "mailrelationsinternationnals": "",
+    "responsable": "",
+    "téléphone": "",
+    "urlerasmus": "",
+    "urlsiteécole": ""
+  },
+  {
+    "pays": "Chili",
+    "ville": "Santiago",
+    "nomécole": "Universidad Andrés Bello (Campus Crativo)",
+    "complémentnomécole": "UNAB",
+    "filières": "A & D",
+    "nombredeplacessemestre": "2 BA",
+    "commentairesOUT": "",
+    "fillière": [
+      {
+        "BA AV": "Visuals Arts",
+        "BA Design Produit, Mode, Bij & acc": "Product Design/ Clothing and Textile Design",
+        "BA AI": "Architecture",
+        "MASTER AV": "Visuals Arts",
+        "MA Architecture Intérieure": "Architecture",
+        "MA Bijou Mode Accessoire": "Product Design/ Clothing and Textile Design"
+      }
+    ],
+    "latitude": "",
+    "longitude": "",
+    "adresse": "",
+    "mailrelationsinternationnals": "",
+    "responsable": "",
+    "téléphone": "",
+    "urlerasmus": "",
+    "urlsiteécole": ""
+  },
+  {
+    "pays": "Chine",
+    "ville": "Hangzhou",
+    "nomécole": "China Academy of Art",
+    "complémentnomécole": "CAA",
+    "filières": "A & D",
+    "nombredeplacessemestre": "N/A",
+    "commentairesOUT": "",
+    "fillière": [
+      {
+        "BA AV": "Fine Arts/ Image and Media/ Sculpture and Public Art/ Ceramics/ Fiber Art",
+        "BA CV": "Graphic Design",
+        "BA Design Produit, Mode, Bij & acc": "Textile and Fashion Design/ Jewellery/ Fashion Product Design",
+        "BA AI": "Architecture / Urban Space and Design",
+        "Cinéma": "Film and Animation",
+        "MASTER AV": "Fine Arts/ Image and Media/ Sculpture and Public Art/ Ceramics/ Fiber Art",
+        "MA Media Design": "InterMedia Art/ Animation and Games",
+        "MA Espace & Comm (CV-AI)": "Graphic Design/ Urban Space and Design",
+        "MA Architecture Intérieure": "Architecture",
+        "MA Bijou Mode Accessoire": "Textile and Fashion Design/ Jewellery/ Fashion Product Design"
+      }
+    ],
+    "latitude": "",
+    "longitude": "",
+    "adresse": "",
+    "mailrelationsinternationnals": "",
+    "responsable": "",
+    "téléphone": "",
+    "urlerasmus": "",
+    "urlsiteécole": ""
+  },
+  {
+    "pays": "Chine",
+    "ville": "Hong Kong",
+    "nomécole": "Hong Kong Design Institute",
+    "complémentnomécole": "HKDI",
+    "filières": "A & D",
+    "nombredeplacessemestre": "To be agreed by both parties",
+    "commentairesOUT": "Attention ! Certains départments ne sont pas accessibles au SP ou au SA. Voir leur factsheet !",
+    "fillière": [
+      {
+        "BA AV": "Visual Arts and Culture",
+        "BA CV": "Adverstising Design / Illustration / User Experience Design / Visual Communicat ion Design",
+        "BA Design Produit, Mode, Bij & acc": "Jewellery Design and Technology (1-2-3)/ Fashion Design (3)/ Costume Design for Performance / Fashion Media Design / Fashion Image Design",
+        "BA AI": "Interior Design (1-2- 3) / Design for Event, Exhibition and Performance",
+        "MA Media Design": "Digital Media/ Digital Filming",
+        "MA Espace & Comm (CV-AI)": "Graphic Communicat ion and Typography/ Creative Illustration and Comic Art",
+        "MA Architecture Intérieure": "Architecture and Interior",
+        "MA Bijou Mode Accessoire": "Product Design/ Jewellery Design/ Jewellery Branding and Promotion/ Fashion Design/ Fashion Sportswear and Body wear/ Fashion Sport shoes Design and 3D Technology)"
+      }
+    ],
+    "latitude": "",
+    "longitude": "",
+    "adresse": "",
+    "mailrelationsinternationnals": "",
+    "responsable": "",
+    "téléphone": "",
+    "urlerasmus": "",
+    "urlsiteécole": ""
+  },
+  {
+    "pays": "Chine",
+    "ville": "Shanghai",
+    "nomécole": "Tongji University (College of Design and Innovation)",
+    "complémentnomécole": "",
+    "filières": "Design & Innovation",
+    "nombredeplacessemestre": "2-3 students",
+    "commentairesOUT": "Etudiantexs OUT ne peuvent pas être orginaire de Chine, HK, Macao, Taiwan.",
+    "fillière": [
+      {
+        "BA CV": "Media and Communicat ion Design",
+        "BA Design Produit, Mode, Bij & acc": "Industrial Design / Product Design",
+        "BA AI": "Environment al design",
+        "MA Media Design": "Interaction Design/ AI and Data Design",
+        "MA Espace & Comm (CV-AI)": "Media and Communicat ion Design",
+        "MA Architecture Intérieure": "Environment al Design",
+        "MA Bijou Mode Accessoire": "Industrial Design"
+      }
+    ],
+    "latitude": "",
+    "longitude": "",
+    "adresse": "",
+    "mailrelationsinternationnals": "",
+    "responsable": "",
+    "téléphone": "",
+    "urlerasmus": "",
+    "urlsiteécole": ""
+  },
+  {
+    "pays": "Chine",
+    "ville": "Tsinghua",
+    "nomécole": "Tsinghua University - Academy of Arts and Design",
+    "complémentnomécole": "AADTHU",
+    "filières": "AI + A&D",
+    "nombredeplacessemestre": "2 BA / MA",
+    "commentairesOUT": "",
+    "fillière": [
+      {
+        "BA AV": "Paintings/ Sculpture/ Art and Crafts/ Ceramic Design",
+        "BA CV": "Visual Communicat ion Design",
+        "BA Design Produit, Mode, Bij & acc": "Industrial Design/ Environment al Art Design/ Textile and Fashion Design",
+        "BA AI": "Architecture / Urban Planning / Landscape Architecture",
+        "MASTER AV": "Paintings/ Sculpture/ Art and Crafts/ Ceramic Design",
+        "MA Espace & Comm (CV-AI)": "Visual Communicat ion Design",
+        "MA Architecture Intérieure": "Architecture / Urban Planning / Landscape Architecture",
+        "MA Bijou Mode Accessoire": "Industrial Design/ Environment al Art Design/ Textile and Fashion Design"
+      }
+    ],
+    "latitude": "",
+    "longitude": "",
+    "adresse": "",
+    "mailrelationsinternationnals": "",
+    "responsable": "",
+    "téléphone": "",
+    "urlerasmus": "",
+    "urlsiteécole": ""
+  },
+  {
+    "pays": "Corée",
+    "ville": "Seoul",
+    "nomécole": "Korean National University of Arts",
+    "complémentnomécole": "KARTS",
+    "filières": "Fine Arts, Design, Architecture, Art Theory",
+    "nombredeplacessemestre": "tbd",
+    "commentairesOUT": "",
+    "fillière": [
+      {
+        "BA AV": "Fine Arts",
+        "BA CV": "Visual Communicat ion Design",
+        "BA Design Produit, Mode, Bij & acc": "Product Design",
+        "BA AI": "Architecture",
+        "Cinéma": "Filmmaking/ Broadcasting / Animation",
+        "MASTER AV": "Fine Arts",
+        "MA Media Design": "Interaction Design/ Multimedia",
+        "MA Espace & Comm (CV-AI)": "Visual Communicat ion Design",
+        "MA Architecture Intérieure": "Architecture",
+        "MA Bijou Mode Accessoire": "Product Design"
+      }
+    ],
+    "latitude": "",
+    "longitude": "",
+    "adresse": "",
+    "mailrelationsinternationnals": "",
+    "responsable": "",
+    "téléphone": "",
+    "urlerasmus": "",
+    "urlsiteécole": ""
+  },
+  {
+    "pays": "Danemark",
+    "ville": "Copenhagen",
+    "nomécole": "Royal Danish Academy - Architecture, Design and Conservation",
+    "complémentnomécole": "",
+    "filières": "Graphic Design / Fashion / Jewellery / Interior Architecture",
+    "nombredeplacessemestre": "1 BA / MA ! Changement 1 personne par semesstre désormais ! Et seulement au SP (semestre de printemps)",
+    "commentairesOUT": "",
+    "fillière": [
+      {
+        "BA AV": "Crafts in Glass and Ceramics",
+        "BA CV": "Graphic Design",
+        "BA Design Produit, Mode, Bij & acc": "Fashion and Product Design",
+        "BA AI": "Architecture and Design/ « Taking Place » (Architectur e and Culture)",
+        "MA Media Design": "Visual Games and Media Design",
+        "MA Espace & Comm (CV-AI)": "Graphic Communicat ion Design",
+        "MA Architecture Intérieure": "Product, Material and Context/ Spatial Design/ Political Architecture (Critical Sustainabilit y)/ Art and Architecture (Architectur e and Culture)",
+        "MA Bijou Mode Accessoire": "Fashion, Clothing, Textile « new landscape for change »"
+      }
+    ],
+    "latitude": "",
+    "longitude": "",
+    "adresse": "",
+    "mailrelationsinternationnals": "",
+    "responsable": "",
+    "téléphone": "",
+    "urlerasmus": "",
+    "urlsiteécole": ""
+  },
+  {
+    "pays": "Danemark",
+    "ville": "Kolding",
+    "nomécole": "Design School Kolding",
+    "complémentnomécole": "",
+    "filières": "Design",
+    "nombredeplacessemestre": "2 BA / MA",
+    "commentairesOUT": "Échange en printemps seulement. Master peuvent postuler en BA.",
+    "fillière": [
+      {
+        "BA CV": "Communicat ion Design",
+        "BA Design Produit, Mode, Bij & acc": "Accessory Design/ Fashion Design/ Textile Design/ Industrial Design"
+      }
+    ],
+    "latitude": "",
+    "longitude": "",
+    "adresse": "",
+    "mailrelationsinternationnals": "",
+    "responsable": "",
+    "téléphone": "",
+    "urlerasmus": "",
+    "urlsiteécole": ""
+  },
+  {
+    "pays": "Danemark",
+    "ville": "Copenhagen",
+    "nomécole": "The Royal Danish Academy of Fine Arts",
+    "complémentnomécole": "The Royal Danish Academy of Fine Arts, Schools of Visual Art",
+    "filières": "Fine Arts",
+    "nombredeplacessemestre": "2 BA / MA",
+    "commentairesOUT": "Danois demandé en BA",
+    "fillière": [
+      {
+        "BA AV": "Fine Arts",
+        "MASTER AV": "Fine Arts"
+      }
+    ],
+    "latitude": "",
+    "longitude": "",
+    "adresse": "",
+    "mailrelationsinternationnals": "",
+    "responsable": "",
+    "téléphone": "",
+    "urlerasmus": "",
+    "urlsiteécole": ""
+  },
+  {
+    "pays": "Ecosse",
+    "ville": "Glasgow",
+    "nomécole": "Glasgow shool of Art",
+    "complémentnomécole": "",
+    "filières": "Jewllery",
+    "nombredeplacessemestre": "",
+    "commentairesOUT": "Echange à l'automne uniquement",
+    "fillière": [
+      {
+        "BA Design Produit, Mode, Bij & acc": "Design Produits"
+      }
+    ],
+    "latitude": "",
+    "longitude": "",
+    "adresse": "",
+    "mailrelationsinternationnals": "",
+    "responsable": "",
+    "téléphone": "",
+    "urlerasmus": "",
+    "urlsiteécole": ""
+  },
+  {
+    "pays": "Espagne",
+    "ville": "Barcelona",
+    "nomécole": "Universitat Ramon Llull",
+    "complémentnomécole": "ESDI - Esucola Superior de Disseny Universitat Ramon Llull",
+    "filières": "Fashion, Interior and Industrial design",
+    "nombredeplacessemestre": "2 BA",
+    "commentairesOUT": "",
+    "fillière": [
+      {
+        "BA CV": "(Graphic Design)",
+        "BA Design Produit, Mode, Bij & acc": "Product Design/ Fashion Design",
+        "BA AI": "Interior Design"
+      }
+    ],
+    "latitude": "",
+    "longitude": "",
+    "adresse": "",
+    "mailrelationsinternationnals": "",
+    "responsable": "",
+    "téléphone": "",
+    "urlerasmus": "",
+    "urlsiteécole": ""
+  },
+  {
+    "pays": "Espagne",
+    "ville": "Barcelona",
+    "nomécole": "Escola Massana",
+    "complémentnomécole": "Escola Massana Centre d'Art i Disseny",
+    "filières": "A & D",
+    "nombredeplacessemestre": "2 BA",
+    "commentairesOUT": "Attention ! Délai unique pour le SA et le SP au 20 avril ! Postulation pour le SP en septembre également, mais non garanti.",
+    "fillière": [
+      {
+        "BA AV": "Applied Art/ Art/ Visual Narration",
+        "BA CV": "Visual Communicat ion",
+        "BA Design Produit, Mode, Bij & acc": "Design",
+        "BA AI": "Design"
+      }
+    ],
+    "latitude": "",
+    "longitude": "",
+    "adresse": "",
+    "mailrelationsinternationnals": "",
+    "responsable": "",
+    "téléphone": "",
+    "urlerasmus": "",
+    "urlsiteécole": ""
+  },
+  {
+    "pays": "Espagne",
+    "ville": "Coruña",
+    "nomécole": "Universidad de a Coruña",
+    "complémentnomécole": "UDC",
+    "filières": "Fashion",
+    "nombredeplacessemestre": "2 BA",
+    "commentairesOUT": "",
+    "fillière": [
+      {
+        "BA Design Produit, Mode, Bij & acc": "Fashion Industry and Managemen t",
+        "BA AI": "(AI and Industrial Design)"
+      }
+    ],
+    "latitude": "",
+    "longitude": "",
+    "adresse": "",
+    "mailrelationsinternationnals": "",
+    "responsable": "",
+    "téléphone": "",
+    "urlerasmus": "",
+    "urlsiteécole": ""
+  },
+  {
+    "pays": "Espagne",
+    "ville": "Madrid",
+    "nomécole": "Universidad Complutense de Madrid",
+    "complémentnomécole": "UCM",
+    "filières": "Fine Arts",
+    "nombredeplacessemestre": "2 BA / MA",
+    "commentairesOUT": "",
+    "fillière": [
+      {
+        "BA AV": "Fine Arts",
+        "BA CV": "Communicat ion Design",
+        "MASTER AV": "Creative Writing/ Contempora ry Sculpture",
+        "MA Media Design": "Audiovisual Translation and Localization",
+        "MA Espace & Comm (CV-AI)": "Design",
+        "MA Architecture Intérieure": "Design",
+        "MA Bijou Mode Accessoire": "Design"
+      }
+    ],
+    "latitude": "",
+    "longitude": "",
+    "adresse": "",
+    "mailrelationsinternationnals": "",
+    "responsable": "",
+    "téléphone": "",
+    "urlerasmus": "",
+    "urlsiteécole": ""
+  },
+  {
+    "pays": "Espagne",
+    "ville": "Madrid",
+    "nomécole": "Escuela Superior de Diseño de Madrid",
+    "complémentnomécole": "ESDM",
+    "filières": "fashion, graphic, interior, product (interior)",
+    "nombredeplacessemestre": "2 BA / MA",
+    "commentairesOUT": "",
+    "fillière": [
+      {
+        "BA AV": "Graphic Arts",
+        "BA CV": "Graphic Design",
+        "BA Design Produit, Mode, Bij & acc": "Fashion Design/ Product Design",
+        "BA AI": "Interior Design",
+        "MA Media Design": "Interactive Design",
+        "MA Espace & Comm (CV-AI)": "Commercial Space Design Design",
+        "MA Architecture Intérieure": "Commercial Space Design Design"
+      }
+    ],
+    "latitude": "",
+    "longitude": "",
+    "adresse": "",
+    "mailrelationsinternationnals": "",
+    "responsable": "",
+    "téléphone": "",
+    "urlerasmus": "",
+    "urlsiteécole": ""
+  },
+  {
+    "pays": "Espagne",
+    "ville": "Barcelona",
+    "nomécole": "Universidad de Vic",
+    "complémentnomécole": "BAU - Centro Universitario de Diseno de Barcelona & Universidad de Vic",
+    "filières": "A & D",
+    "nombredeplacessemestre": "2 BA / MA",
+    "commentairesOUT": "",
+    "fillière": [
+      {
+        "BA AV": "Fine Arts",
+        "BA CV": "Design",
+        "BA Design Produit, Mode, Bij & acc": "Design",
+        "BA AI": "Design",
+        "MA Media Design": "Audiovisual Innovation and Interactive Environment s/ Digital Experience Design",
+        "MA Espace & Comm (CV-AI)": "Graphic Communicat ion Design/ Graphic Design / Creative Illustration/ Motion Graphic Design",
+        "MA Architecture Intérieure": "Interior Design",
+        "MA Bijou Mode Accessoire": "Fashion Design and Technology/ Fashion Creative Direction and Artistic Processes"
+      }
+    ],
+    "latitude": "",
+    "longitude": "",
+    "adresse": "",
+    "mailrelationsinternationnals": "",
+    "responsable": "",
+    "téléphone": "",
+    "urlerasmus": "",
+    "urlsiteécole": ""
+  },
+  {
+    "pays": "Estonie",
+    "ville": "Tallinn",
+    "nomécole": "Estonian Academy of Arts",
+    "complémentnomécole": "EKA",
+    "filières": "A & D",
+    "nombredeplacessemestre": "",
+    "commentairesOUT": "(workshops en Jan optionnels)",
+    "fillière": [
+      {
+        "BA AV": "Painting/ Installations and Sculpture/ Graphic Arts/ Glass/ Ceramics/ Photography",
+        "BA CV": "Graphic Design",
+        "BA Design Produit, Mode, Bij & acc": "Accessory Design/ Fashion Design/ Textile Design/ Jewellery and Blacksmithin g/ Industrial Design/ Digital Product Design",
+        "BA AI": "Interior Design/ Scenography",
+        "Cinéma": "Cf. remarque",
+        "MASTER AV": "Ceramics/ Glass",
+        "MA Media Design": "Interaction Design",
+        "MA Espace & Comm (CV-AI)": "Graphic Design",
+        "MA Architecture Intérieure": "Interior Design",
+        "MA Bijou Mode Accessoire": "Accessory Design/ Fashion Design/ Textile Design/ Jewellery and Backsmithin g"
+      }
+    ],
+    "latitude": "",
+    "longitude": "",
+    "adresse": "",
+    "mailrelationsinternationnals": "",
+    "responsable": "",
+    "téléphone": "",
+    "urlerasmus": "",
+    "urlsiteécole": ""
+  },
+  {
+    "pays": "France",
+    "ville": "Aix-en- Provence",
+    "nomécole": "Ecole Supérieure d'Art d'Aix- en-Provence",
+    "complémentnomécole": "ESAAIX",
+    "filières": "A & D",
+    "nombredeplacessemestre": "2 BA / MA",
+    "commentairesOUT": "",
+    "fillière": [
+      {
+        "BA AV": "Fine Arts",
+        "BA CV": "Graphic Design",
+        "MASTER AV": "Fine Arts",
+        "MA Media Design": "Interaction Media, Game Design, Programmati on, 2D-3D",
+        "MA Espace & Comm (CV-AI)": "Graphic Design"
+      }
+    ],
+    "latitude": "",
+    "longitude": "",
+    "adresse": "",
+    "mailrelationsinternationnals": "",
+    "responsable": "",
+    "téléphone": "",
+    "urlerasmus": "",
+    "urlsiteécole": ""
+  },
+  {
+    "pays": "France",
+    "ville": "Annecy",
+    "nomécole": "Ecole d'Art de la Communauté d'Agglomération d'Annecy",
+    "complémentnomécole": "ESAAA - Ecole Supérieur d’Art Annecy Alpes",
+    "filières": "A & D",
+    "nombredeplacessemestre": "2 BA / MA",
+    "commentairesOUT": "",
+    "fillière": [
+      {
+        "BA AV": "Fine Arts",
+        "BA AI": "Design and Space",
+        "MASTER AV": "Fine Arts",
+        "MA Architecture Intérieure": "Design and Terrain"
+      }
+    ],
+    "latitude": "",
+    "longitude": "",
+    "adresse": "",
+    "mailrelationsinternationnals": "",
+    "responsable": "",
+    "téléphone": "",
+    "urlerasmus": "",
+    "urlsiteécole": ""
+  },
+  {
+    "pays": "France",
+    "ville": "Arles",
+    "nomécole": "École Nationale Supérieure de la Photographie",
+    "complémentnomécole": "ENS de la Photographie",
+    "filières": "Fine Art & Photography",
+    "nombredeplacessemestre": "1 MA",
+    "commentairesOUT": "Echange uniquement au semestre d'automne",
+    "fillière": [
+      {
+        "MASTER AV": "Photography"
+      }
+    ],
+    "latitude": "",
+    "longitude": "",
+    "adresse": "",
+    "mailrelationsinternationnals": "",
+    "responsable": "",
+    "téléphone": "",
+    "urlerasmus": "",
+    "urlsiteécole": ""
+  },
+  {
+    "pays": "France",
+    "ville": "Besançon",
+    "nomécole": "Institut Supérieur des Beaux Arts de Besançon",
+    "complémentnomécole": "ISBA",
+    "filières": "Communication Visuelle + Arts Visuels",
+    "nombredeplacessemestre": "2 BA / MA",
+    "commentairesOUT": "",
+    "fillière": [
+      {
+        "BA AV": "Fine Arts",
+        "BA CV": "Visual Communicat ion",
+        "MASTER AV": "Fine Arts",
+        "MA Espace & Comm (CV-AI)": "Visual Communicat ion"
+      }
+    ],
+    "latitude": "",
+    "longitude": "",
+    "adresse": "",
+    "mailrelationsinternationnals": "",
+    "responsable": "",
+    "téléphone": "",
+    "urlerasmus": "",
+    "urlsiteécole": ""
+  },
+  {
+    "pays": "France",
+    "ville": "Bordeaux",
+    "nomécole": "Université Bordeaux Montaigne",
+    "complémentnomécole": "",
+    "filières": "CV illustration",
+    "nombredeplacessemestre": "2 BA / MA",
+    "commentairesOUT": "Contrat Arts visuels, Design et Communication visuelle . Programme à aller voir. Y comprtis cinéma et arts de la scène.",
+    "fillière": [
+      {
+        "BA AV": "Fine Arts",
+        "BA CV": "Visual Communicat ion",
+        "Cinéma": "Cinéma et Audiovisuel",
+        "MASTER AV": "Fine Arts",
+        "MA Media Design": "Interactivité et numérique"
+      }
+    ],
+    "latitude": "",
+    "longitude": "",
+    "adresse": "",
+    "mailrelationsinternationnals": "",
+    "responsable": "",
+    "téléphone": "",
+    "urlerasmus": "",
+    "urlsiteécole": ""
+  },
+  {
+    "pays": "France",
+    "ville": "Paris-Saclay",
+    "nomécole": "Ecole normale supérieure Paris-Saclay",
+    "complémentnomécole": "ENS Paris-Saclay",
+    "filières": "MA Recherche en Design seulement ?",
+    "nombredeplacessemestre": "2 MA",
+    "commentairesOUT": "",
+    "fillière": [
+      {
+        "MA Media Design": "cf. Remarque",
+        "MA Espace & Comm (CV-AI)": "cf. Remarque",
+        "MA Architecture Intérieure": "cf. Remarque",
+        "MA Bijou Mode Accessoire": "cf. Remarque"
+      }
+    ],
+    "latitude": "",
+    "longitude": "",
+    "adresse": "",
+    "mailrelationsinternationnals": "",
+    "responsable": "",
+    "téléphone": "",
+    "urlerasmus": "",
+    "urlsiteécole": ""
+  },
+  {
+    "pays": "France",
+    "ville": "Paris Cergy",
+    "nomécole": "Ecole Nationale Supérieure d'Arts de Paris Cergy",
+    "complémentnomécole": "ENSAPC",
+    "filières": "A & D",
+    "nombredeplacessemestre": "2 BA / 1 MA",
+    "commentairesOUT": "",
+    "fillière": [
+      {
+        "BA AV": "Visuals Arts",
+        "BA CV": "Graphic Design",
+        "BA AI": "Interior Architecture",
+        "Cinéma": "Cinéma",
+        "MASTER AV": "Visuals Arts/ Sounds Arts",
+        "MA Espace & Comm (CV-AI)": "Graphic Design",
+        "MA Architecture Intérieure": "Interior Architecture"
+      }
+    ],
+    "latitude": "",
+    "longitude": "",
+    "adresse": "",
+    "mailrelationsinternationnals": "",
+    "responsable": "",
+    "téléphone": "",
+    "urlerasmus": "",
+    "urlsiteécole": ""
+  },
+  {
+    "pays": "France",
+    "ville": "Dijon",
+    "nomécole": "Ecole Nationale Supérieure d'Art de Dijon",
+    "complémentnomécole": "ENSA",
+    "filières": "A & D",
+    "nombredeplacessemestre": "2 BA / MA",
+    "commentairesOUT": "",
+    "fillière": [
+      {
+        "BA AV": "Fine Arts",
+        "BA AI": "Space Design",
+        "MASTER AV": "Fine Arts",
+        "MA Architecture Intérieure": "Space Design"
+      }
+    ],
+    "latitude": "",
+    "longitude": "",
+    "adresse": "",
+    "mailrelationsinternationnals": "",
+    "responsable": "",
+    "téléphone": "",
+    "urlerasmus": "",
+    "urlsiteécole": ""
+  },
+  {
+    "pays": "France",
+    "ville": "Grenoble",
+    "nomécole": "Ecole Supérieure d'Art et de Design Grenoble Valence",
+    "complémentnomécole": "ESAD Grenoble-Valence",
+    "filières": "Fine arts & Visual Communication",
+    "nombredeplacessemestre": "2 BA / MA",
+    "commentairesOUT": "",
+    "fillière": [
+      {
+        "BA AV": "Fine Arts",
+        "BA CV": "Graphic Design",
+        "MASTER AV": "Fine Arts",
+        "MA Espace & Comm (CV-AI)": "Graphic Design"
+      }
+    ],
+    "latitude": "",
+    "longitude": "",
+    "adresse": "",
+    "mailrelationsinternationnals": "",
+    "responsable": "",
+    "téléphone": "",
+    "urlerasmus": "",
+    "urlsiteécole": ""
+  },
+  {
+    "pays": "France",
+    "ville": "Limoges",
+    "nomécole": "ENSA Limoges",
+    "complémentnomécole": "Ecole nationale supérieure d'art Limoges",
+    "filières": "A & D",
+    "nombredeplacessemestre": "2 BA / MA",
+    "commentairesOUT": "",
+    "fillière": [
+      {
+        "BA AV": "Fine Arts",
+        "BA CV": "Design",
+        "BA Design Produit, Mode, Bij & acc": "Design",
+        "BA AI": "Design",
+        "MASTER AV": "Fine Arts",
+        "MA Espace & Comm (CV-AI)": "Design",
+        "MA Architecture Intérieure": "Design",
+        "MA Bijou Mode Accessoire": "Design"
+      }
+    ],
+    "latitude": "",
+    "longitude": "",
+    "adresse": "",
+    "mailrelationsinternationnals": "",
+    "responsable": "",
+    "téléphone": "",
+    "urlerasmus": "",
+    "urlsiteécole": ""
+  },
+  {
+    "pays": "France",
+    "ville": "Marseille",
+    "nomécole": "Ecole Supérieure d'Art et de Design Marseille- Méditerranée",
+    "complémentnomécole": "ESADMM",
+    "filières": "A & D",
+    "nombredeplacessemestre": "2 BA / MA",
+    "commentairesOUT": "",
+    "fillière": [
+      {
+        "BA AV": "Fine Arts",
+        "BA Design Produit, Mode, Bij & acc": "Design",
+        "BA AI": "Design",
+        "MASTER AV": "Fine Arts",
+        "MA Architecture Intérieure": "Design",
+        "MA Bijou Mode Accessoire": "Design"
+      }
+    ],
+    "latitude": "",
+    "longitude": "",
+    "adresse": "",
+    "mailrelationsinternationnals": "",
+    "responsable": "",
+    "téléphone": "",
+    "urlerasmus": "",
+    "urlsiteécole": ""
+  },
+  {
+    "pays": "France",
+    "ville": "Nantes Saint Nazaire",
+    "nomécole": "Ecole Supérieure des Beaux- Arts de Nantes Métropole",
+    "complémentnomécole": "ESBA Nantes Saint Nazaire",
+    "filières": "A & D",
+    "nombredeplacessemestre": "2 BA / MA",
+    "commentairesOUT": "",
+    "fillière": [
+      {
+        "BA AV": "Fine Arts",
+        "MASTER AV": "Fine Arts"
+      }
+    ],
+    "latitude": "",
+    "longitude": "",
+    "adresse": "",
+    "mailrelationsinternationnals": "",
+    "responsable": "",
+    "téléphone": "",
+    "urlerasmus": "",
+    "urlsiteécole": ""
+  },
+  {
+    "pays": "France",
+    "ville": "Nice",
+    "nomécole": "Ecole Nationale Supérieure d'Art de Nice 'Villa Arson'",
+    "complémentnomécole": "Villa Arson",
+    "filières": "A & D",
+    "nombredeplacessemestre": "2 BA / MA",
+    "commentairesOUT": "",
+    "fillière": [
+      {
+        "BA AV": "Fine Arts",
+        "MASTER AV": "Fine Arts"
+      }
+    ],
+    "latitude": "",
+    "longitude": "",
+    "adresse": "",
+    "mailrelationsinternationnals": "",
+    "responsable": "",
+    "téléphone": "",
+    "urlerasmus": "",
+    "urlsiteécole": ""
+  },
+  {
+    "pays": "France",
+    "ville": "Orléans",
+    "nomécole": "Ecole Supérieure d'Art et de Design d'Orléans",
+    "complémentnomécole": "ÉSAD Orléans",
+    "filières": "Design",
+    "nombredeplacessemestre": "2 MA",
+    "commentairesOUT": "",
+    "fillière": [
+      {
+        "BA CV": "Graphic Design",
+        "BA AI": "Objects and Space Design/ Architecture",
+        "MA Media Design": "Medias Archeology/ Media Design : Visual Media/ Connected Objects Design and Data Design",
+        "MA Espace & Comm (CV-AI)": "Media Design : Edition",
+        "MA Architecture Intérieure": "Common Design (Design des communs)"
+      }
+    ],
+    "latitude": "",
+    "longitude": "",
+    "adresse": "",
+    "mailrelationsinternationnals": "",
+    "responsable": "",
+    "téléphone": "",
+    "urlerasmus": "",
+    "urlsiteécole": ""
+  },
+  {
+    "pays": "France",
+    "ville": "Paris",
+    "nomécole": "Ecole Nationale Superieure des Arts Decoratifs (ENSAD)",
+    "complémentnomécole": "ENSAD",
+    "filières": "A & D",
+    "nombredeplacessemestre": "2 BA / MA",
+    "commentairesOUT": "",
+    "fillière": [
+      {
+        "BA AV": "Space Art (Art espace)/ Printed Images/ Photo-Vidéo",
+        "BA CV": "Graphic Design",
+        "BA Design Produit, Mode, Bij & acc": "Textile and Material Design/ Clothing Design/ Object Design",
+        "BA AI": "Interior Architecture / Scénographi e",
+        "Cinéma": "Cinéma d'animation",
+        "MASTER AV": "Space Art (Art espace)/ Printed Images/ Photo-Vidéo",
+        "MA Espace & Comm (CV-AI)": "Graphic Design",
+        "MA Architecture Intérieure": "Interior Architecture / Scénographi e",
+        "MA Bijou Mode Accessoire": "Textile and Material Design/ Clothing Design/ Object Design"
+      }
+    ],
+    "latitude": "",
+    "longitude": "",
+    "adresse": "",
+    "mailrelationsinternationnals": "",
+    "responsable": "",
+    "téléphone": "",
+    "urlerasmus": "",
+    "urlsiteécole": ""
+  },
+  {
+    "pays": "France",
+    "ville": "Paris",
+    "nomécole": "Ecole Nationale Supérieure de Création Industrielle - Les Ateliers",
+    "complémentnomécole": "ENSCI",
+    "filières": "0212 -Textile - Mode - Prod - Accessoires",
+    "nombredeplacessemestre": "2 BA / MA",
+    "commentairesOUT": "",
+    "fillière": [
+      {
+        "BA Design Produit, Mode, Bij & acc": "Textile Design/ Industrial Design",
+        "MA Bijou Mode Accessoire": "Textile Design/ Industrial Design"
+      }
+    ],
+    "latitude": "",
+    "longitude": "",
+    "adresse": "",
+    "mailrelationsinternationnals": "",
+    "responsable": "",
+    "téléphone": "",
+    "urlerasmus": "",
+    "urlsiteécole": ""
+  },
+  {
+    "pays": "France",
+    "ville": "Paris",
+    "nomécole": "Ecole Nationale Superieure Louis Lumiere",
+    "complémentnomécole": "ENSLL",
+    "filières": "Cinema",
+    "nombredeplacessemestre": "N/A",
+    "commentairesOUT": "En suspens jusqu'en automne 2025",
+    "fillière": [
+      {
+        "MASTER AV": "Photography"
+      }
+    ],
+    "latitude": "",
+    "longitude": "",
+    "adresse": "",
+    "mailrelationsinternationnals": "",
+    "responsable": "",
+    "téléphone": "",
+    "urlerasmus": "",
+    "urlsiteécole": ""
+  },
+  {
+    "pays": "France",
+    "ville": "Paris / Toulon",
+    "nomécole": "Ecole Camondo",
+    "complémentnomécole": "Ecole Camondo - Les Arts décoratifs",
+    "filières": "AI",
+    "nombredeplacessemestre": "4 BA / MA",
+    "commentairesOUT": "",
+    "fillière": [
+      {
+        "BA AI": "Interior architecture",
+        "MA Architecture Intérieure": "Interior architecture"
+      }
+    ],
+    "latitude": "",
+    "longitude": "",
+    "adresse": "",
+    "mailrelationsinternationnals": "",
+    "responsable": "",
+    "téléphone": "",
+    "urlerasmus": "",
+    "urlsiteécole": ""
+  },
+  {
+    "pays": "France",
+    "ville": "Saint Etienne",
+    "nomécole": "École supérieure d’art et design de Saint-Etienne",
+    "complémentnomécole": "ESADSE",
+    "filières": "A & D",
+    "nombredeplacessemestre": "2 BA / 1 MA",
+    "commentairesOUT": "",
+    "fillière": [
+      {
+        "BA AV": "Visuals Arts",
+        "BA CV": "Graphic Design",
+        "BA AI": "Interior Architecture",
+        "MASTER AV": "Visuals Arts",
+        "MA Media Design": "Design mention Création numérique",
+        "MA Espace & Comm (CV-AI)": "Design Espaces",
+        "MA Architecture Intérieure": "Design Espaces"
+      }
+    ],
+    "latitude": "",
+    "longitude": "",
+    "adresse": "",
+    "mailrelationsinternationnals": "",
+    "responsable": "",
+    "téléphone": "",
+    "urlerasmus": "",
+    "urlsiteécole": ""
+  },
+  {
+    "pays": "France",
+    "ville": "Strasbourg- Mulhouse",
+    "nomécole": "Haute Ecole des Arts du Rhin",
+    "complémentnomécole": "HEAR",
+    "filières": "A & D",
+    "nombredeplacessemestre": "2 BA / MA",
+    "commentairesOUT": "",
+    "fillière": [
+      {
+        "BA AV": "Arts (Paintings, Sculpture, Graphic Arts, Sounds Arts, Photography , Installations,",
+        "BA CV": "Visual Communicat ion/ Illustration",
+        "BA Design Produit, Mode, Bij & acc": "Textile Design",
+        "BA AI": "Scenography",
+        "MASTER AV": "Arts (Paintings, Sculpture, Graphic Arts, Sounds Arts, Photography , Installations,",
+        "MA Media Design": "New Medias Arts",
+        "MA Espace & Comm (CV-AI)": "Visual Communicat ion/ Illustration",
+        "MA Bijou Mode Accessoire": "Textile Design"
+      }
+    ],
+    "latitude": "",
+    "longitude": "",
+    "adresse": "",
+    "mailrelationsinternationnals": "",
+    "responsable": "",
+    "téléphone": "",
+    "urlerasmus": "",
+    "urlsiteécole": ""
+  },
+  {
+    "pays": "France",
+    "ville": "Lyon",
+    "nomécole": "École Nationale Supérieure des Arts et Techniques du Théatre",
+    "complémentnomécole": "ENSATT",
+    "filières": "convention pour stage d'un étudiant Cinéma",
+    "nombredeplacessemestre": "N/A",
+    "commentairesOUT": "",
+    "fillière": [
+      {
+        "Cinéma": "Cinéma"
+      }
+    ],
+    "latitude": "",
+    "longitude": "",
+    "adresse": "",
+    "mailrelationsinternationnals": "",
+    "responsable": "",
+    "téléphone": "",
+    "urlerasmus": "",
+    "urlsiteécole": ""
+  },
+  {
+    "pays": "Géorgie",
+    "ville": "Tbilisi",
+    "nomécole": "Tbilisi State Academy of Art",
+    "complémentnomécole": "L.E.P.L Apollon Kutateladze",
+    "filières": "A & D",
+    "nombredeplacessemestre": "1 BA / 1 MA",
+    "commentairesOUT": "",
+    "fillière": [
+      {
+        "BA AV": "Paintings/ Graphic Art/ Sculpture/ Drawing/ Digital Media/ Photography / Ceramics/ Glass",
+        "BA CV": "Graphic Design",
+        "BA Design Produit, Mode, Bij & acc": "Textile Design/ Fashion Design/ Industrial Design/ Jewellery and Metal decorative plastics",
+        "BA AI": "Interior/ Spatial/ Artistic processing of wood and furniture Design",
+        "MASTER AV": "Paintings/ Graphic Art/ Sculpture/ Drawing/ Digital Media/ Photography / Ceramics/ Glass/ Theater Paintings/ Easel Graphics",
+        "MA Media Design": "Digital and Geometrical Modelling",
+        "MA Espace & Comm (CV-AI)": "Visual Communicat ion and Advertising",
+        "MA Architecture Intérieure": "Interior Architecture / Artistic processing of wood and furniture Design/ Color and Lightening in architecture",
+        "MA Bijou Mode Accessoire": "Textile Design/ Fashion Design/ Jewellery and Metal decorative plastics"
+      }
+    ],
+    "latitude": "",
+    "longitude": "",
+    "adresse": "",
+    "mailrelationsinternationnals": "",
+    "responsable": "",
+    "téléphone": "",
+    "urlerasmus": "",
+    "urlsiteécole": ""
+  },
+  {
+    "pays": "Grande Bretagne",
+    "ville": "London",
+    "nomécole": "Kingston University",
+    "complémentnomécole": "",
+    "filières": "A & D",
+    "nombredeplacessemestre": "2 BA / MA",
+    "commentairesOUT": "",
+    "fillière": [
+      {
+        "BA AV": "Fine Arts/ Photography",
+        "BA CV": "Graphic Design/ Illustration/ Animation",
+        "BA Design Produit, Mode, Bij & acc": "Fashion Design/ Product and Furniture Design",
+        "BA AI": "Interior Design",
+        "Cinéma": "FilmMaking",
+        "MASTER AV": "Fine Arts/ Photography",
+        "MA Media Design": "Media and Communicat ion",
+        "MA Espace & Comm (CV-AI)": "Graphic Design/ Illustration",
+        "MA Architecture Intérieure": "Interior Design/ Sustainable Design",
+        "MA Bijou Mode Accessoire": "Fashion Design/ Product and Furniture Design/ Sustainable Design/ Sustainable Fashion"
+      }
+    ],
+    "latitude": "",
+    "longitude": "",
+    "adresse": "",
+    "mailrelationsinternationnals": "",
+    "responsable": "",
+    "téléphone": "",
+    "urlerasmus": "",
+    "urlsiteécole": ""
+  },
+  {
+    "pays": "Grande Bretagne",
+    "ville": "London",
+    "nomécole": "University of the Arts London",
+    "complémentnomécole": "Chelsea College, UAL",
+    "filières": "AI",
+    "nombredeplacessemestre": "2 BA",
+    "commentairesOUT": "BA in Interior Design and autumn exchange only",
+    "fillière": [
+      {
+        "BA AV": "(Fine Arts)",
+        "BA CV": "(Graphic Design Communicat ion)",
+        "BA Design Produit, Mode, Bij & acc": "(Textile Design/ Product and Furniture Design)",
+        "BA AI": "Interior Design",
+        "MASTER AV": "(Fine Arts)",
+        "MA Bijou Mode Accessoire": "(Textile Design)"
+      }
+    ],
+    "latitude": "",
+    "longitude": "",
+    "adresse": "",
+    "mailrelationsinternationnals": "",
+    "responsable": "",
+    "téléphone": "",
+    "urlerasmus": "",
+    "urlsiteécole": ""
+  },
+  {
+    "pays": "Grande Bretagne",
+    "ville": "London",
+    "nomécole": "University of the Arts London",
+    "complémentnomécole": "Camberwell College of Arts, UAL",
+    "filières": "A & D",
+    "nombredeplacessemestre": "2 BA",
+    "commentairesOUT": "BA Photography in Spring only BA Drawing, Painting, Sculpture, Graphic Design, Illustration, Interior and Spatial Design",
+    "fillière": [
+      {
+        "BA AV": "Fine Arts (Drawing and Conceptual Practice/ Painting/ Photography and Time based Media, Sculpture)",
+        "BA CV": "Graphic Design/ Illustration",
+        "BA AI": "Interior and Spatial Design",
+        "MASTER AV": "Fine Arts/ illustration",
+        "MA Media Design": "Graphic Design",
+        "MA Architecture Intérieure": "Interior and Spatial Design",
+        "MA Bijou Mode Accessoire": "Design"
+      }
+    ],
+    "latitude": "",
+    "longitude": "",
+    "adresse": "",
+    "mailrelationsinternationnals": "",
+    "responsable": "",
+    "téléphone": "",
+    "urlerasmus": "",
+    "urlsiteécole": ""
+  },
+  {
+    "pays": "Grande Bretagne",
+    "ville": "London",
+    "nomécole": "University of the Arts London",
+    "complémentnomécole": "Central Saint Martins, UAL",
+    "filières": "Jewellery",
+    "nombredeplacessemestre": "2 BA",
+    "commentairesOUT": "Échange en printemps seulement. Et au niveau du Bachelor uniquement. 1 seule place par semestre.",
+    "fillière": [
+      {
+        "BA AV": "(Fine Arts/ Performance / Ceramic Design)",
+        "BA CV": "(Graphic Communicat ion Design)",
+        "BA Design Produit, Mode, Bij & acc": "Jewellery Design",
+        "BA AI": "(Architecture )",
+        "MASTER AV": "(Fine Arts/ Contempora ry Photography / Digital)",
+        "MA Espace & Comm (CV-AI)": "(Communica tion Design)",
+        "MA Architecture Intérieure": "(Narrative Environment s/ Arch: Architecture / Furniture Design)"
+      }
+    ],
+    "latitude": "",
+    "longitude": "",
+    "adresse": "",
+    "mailrelationsinternationnals": "",
+    "responsable": "",
+    "téléphone": "",
+    "urlerasmus": "",
+    "urlsiteécole": ""
+  },
+  {
+    "pays": "Grèce",
+    "ville": "Athens",
+    "nomécole": "Athens School of Fine Arts",
+    "complémentnomécole": "ASFA",
+    "filières": "A & D",
+    "nombredeplacessemestre": "1BA / MA",
+    "commentairesOUT": "",
+    "fillière": [
+      {
+        "BA AV": "Painting/ Sculpture/ Engraving",
+        "MASTER AV": "Visuals Art",
+        "MA Media Design": "Art, Virtual reality and multi- purpose systems of artistic expression",
+        "MA Espace & Comm (CV-AI)": "Digital Forms of Art"
+      }
+    ],
+    "latitude": "",
+    "longitude": "",
+    "adresse": "",
+    "mailrelationsinternationnals": "",
+    "responsable": "",
+    "téléphone": "",
+    "urlerasmus": "",
+    "urlsiteécole": ""
+  },
+  {
+    "pays": "Hongrie",
+    "ville": "Budapest",
+    "nomécole": "Moholy-Nagy University of Art and Design",
+    "complémentnomécole": "MOME",
+    "filières": "A & D",
+    "nombredeplacessemestre": "2 BA / MA",
+    "commentairesOUT": "",
+    "fillière": [
+      {
+        "BA AV": "Ceramics Design/ Glass Design/ Photography",
+        "BA CV": "Graphic Design/ Media Design/ Animation",
+        "BA Design Produit, Mode, Bij & acc": "Textile Design/ Metalwork and Jewellery Design/ Industrial and Product Design",
+        "BA AI": "Interior Architecture and Furniture Design",
+        "Cinéma": "Animation Design",
+        "MASTER AV": "Ceramics Art and Design/ Photography / Metal Work",
+        "MA Media Design": "Media Design/ Animation",
+        "MA Espace & Comm (CV-AI)": "Graphic Design",
+        "MA Architecture Intérieure": "Interior Architecture and Furniture Design",
+        "MA Bijou Mode Accessoire": "Fashion and Textile Design/ Product Design"
+      }
+    ],
+    "latitude": "",
+    "longitude": "",
+    "adresse": "",
+    "mailrelationsinternationnals": "",
+    "responsable": "",
+    "téléphone": "",
+    "urlerasmus": "",
+    "urlsiteécole": ""
+  },
+  {
+    "pays": "Inde",
+    "ville": "Ahmedabad",
+    "nomécole": "CEPT University",
+    "complémentnomécole": "CEPT",
+    "filières": "Design",
+    "nombredeplacessemestre": "2 BA/MA",
+    "commentairesOUT": "",
+    "fillière": [
+      {
+        "BA CV": "Design",
+        "BA Design Produit, Mode, Bij & acc": "Design",
+        "BA AI": "Architecture",
+        "MA Media Design": "MA in Computatio nal Design and Fabrication",
+        "MA Espace & Comm (CV-AI)": "MA in Computatio nal Design and Fabrication",
+        "MA Architecture Intérieure": "Interior Design"
+      }
+    ],
+    "latitude": "",
+    "longitude": "",
+    "adresse": "",
+    "mailrelationsinternationnals": "",
+    "responsable": "",
+    "téléphone": "",
+    "urlerasmus": "",
+    "urlsiteécole": ""
+  },
+  {
+    "pays": "Inde",
+    "ville": "Bangalore",
+    "nomécole": "National Institute of Design",
+    "complémentnomécole": "National Institute of Design R&D",
+    "filières": "Design",
+    "nombredeplacessemestre": "N/A",
+    "commentairesOUT": "",
+    "fillière": [
+      {
+        "BA AV": "Ceramics and Glass Design",
+        "BA CV": "Film and video communicat ion/ Graphic design",
+        "BA Design Produit, Mode, Bij & acc": "Textile Design/Prod uct Design",
+        "BA AI": "Exhibition Design/ Interior and Furniture Design",
+        "Cinéma": "Animation Film",
+        "MASTER AV": "Ceramics and Glass Design",
+        "MA Media Design": "Animation Film Design/ Film and video communicat ion/ Digital Game Design/ Interaction Design/Infor mation Design/ New Media Design/ Graphic Design",
+        "MA Architecture Intérieure": "Interior and Furniture Design",
+        "MA Bijou Mode Accessoire": "Apparel Design/ Lifestyle Accessory Design/ Textile Design"
+      }
+    ],
+    "latitude": "",
+    "longitude": "",
+    "adresse": "",
+    "mailrelationsinternationnals": "",
+    "responsable": "",
+    "téléphone": "",
+    "urlerasmus": "",
+    "urlsiteécole": ""
+  },
+  {
+    "pays": "Irlande",
+    "ville": "Dublin",
+    "nomécole": "National College of Art and Design",
+    "complémentnomécole": "NCAD, Dublin",
+    "filières": "A & D",
+    "nombredeplacessemestre": "2 BA / MA",
+    "commentairesOUT": "",
+    "fillière": [
+      {
+        "BA AV": "Print/ Media/ Painting/ Sculpture and expanded practice/ Applied Materials (Textile Art/ Artefacts and Hard Materials (Ceramics and Glass))",
+        "BA CV": "Graphic Design/ Illustration",
+        "BA Design Produit, Mode, Bij & acc": "Fashion Design/ Jewellery and Objects/ Product Design/ Textile and Surface Design",
+        "Cinéma": "Moving Image",
+        "MASTER AV": "Fine Arts",
+        "MA Media Design": "Interaction Design",
+        "MA Espace & Comm (CV-AI)": "Communicat ion Design/ Design for Body and Environment",
+        "MA Bijou Mode Accessoire": "Product Design"
+      }
+    ],
+    "latitude": "",
+    "longitude": "",
+    "adresse": "",
+    "mailrelationsinternationnals": "",
+    "responsable": "",
+    "téléphone": "",
+    "urlerasmus": "",
+    "urlsiteécole": ""
+  },
+  {
+    "pays": "Islande",
+    "ville": "Reykjavik",
+    "nomécole": "Iceland University of the Arts - Listaháskóli Íslands",
+    "complémentnomécole": "",
+    "filières": "Visual Arts & Design",
+    "nombredeplacessemestre": "2 BA / MA",
+    "commentairesOUT": "MA en Design and New Environnement",
+    "fillière": [
+      {
+        "BA AV": "Fine Arts",
+        "BA CV": "Visual Communicat ion",
+        "BA Design Produit, Mode, Bij & acc": "Fashion Design/ Product Design",
+        "BA AI": "Architecture",
+        "MASTER AV": "Fine Arts",
+        "MA Architecture Intérieure": "Architecture"
+      }
+    ],
+    "latitude": "",
+    "longitude": "",
+    "adresse": "",
+    "mailrelationsinternationnals": "",
+    "responsable": "",
+    "téléphone": "",
+    "urlerasmus": "",
+    "urlsiteécole": ""
+  },
+  {
+    "pays": "Italie",
+    "ville": "Bologna",
+    "nomécole": "Accademia di Belle Arti di Bologna",
+    "complémentnomécole": "ABABO",
+    "filières": "A & D",
+    "nombredeplacessemestre": "2 BA / MA",
+    "commentairesOUT": "",
+    "fillière": [
+      {
+        "BA AV": "Visuals Art/ Art Graphics/ Painting/ Sculpture",
+        "BA CV": "Graphic Design/ Illustration/ Comics and illustration",
+        "BA Design Produit, Mode, Bij & acc": "Fashion Design/ Product Design/ Design of Applied Art",
+        "BA AI": "Scenography",
+        "Cinéma": "Cinema and audiovisual languages",
+        "MASTER AV": "Painting Visual Arts/ Art graphics/ Sculpture/ Illustration for publishing/ Comics language",
+        "MA Architecture Intérieure": "Architecture decoration/ Scenography and layout of exhibition and museum spaces/ Opera theater scenography and musical show",
+        "MA Bijou Mode Accessoire": "Fashion Design"
+      }
+    ],
+    "latitude": "",
+    "longitude": "",
+    "adresse": "",
+    "mailrelationsinternationnals": "",
+    "responsable": "",
+    "téléphone": "",
+    "urlerasmus": "",
+    "urlsiteécole": ""
+  },
+  {
+    "pays": "Italie",
+    "ville": "Milano",
+    "nomécole": "Politecnico di Milano",
+    "complémentnomécole": "POLIMI",
+    "filières": "D",
+    "nombredeplacessemestre": "2 BA / 1 MA",
+    "commentairesOUT": "",
+    "fillière": [
+      {
+        "BA AI": "Interior Design",
+        "MA Media Design": "Digital and Interaction system",
+        "MA Espace & Comm (CV-AI)": "Communicat ion Design",
+        "MA Architecture Intérieure": "Interior and Spatial Design",
+        "MA Bijou Mode Accessoire": "Design for Fashion system"
+      }
+    ],
+    "latitude": "",
+    "longitude": "",
+    "adresse": "",
+    "mailrelationsinternationnals": "",
+    "responsable": "",
+    "téléphone": "",
+    "urlerasmus": "",
+    "urlsiteécole": ""
+  },
+  {
+    "pays": "Italie",
+    "ville": "Milano",
+    "nomécole": "Accademia di Belle Arti di Brera",
+    "complémentnomécole": "",
+    "filières": "A & D",
+    "nombredeplacessemestre": "2 BA / 1 MA",
+    "commentairesOUT": "",
+    "fillière": [
+      {
+        "BA AV": "Visuals Arts (paintings/ Sculpture/ Graphic Arts)/ Decoration",
+        "BA CV": "Communicat ion and Art Didactic",
+        "BA Design Produit, Mode, Bij & acc": "Artistic Design for Business",
+        "BA AI": "Scenography / Set Design",
+        "MASTER AV": "Visuals Arts (paintings/ Sculpture/ Graphic Arts)/ Decoration/ Art Therapy/ Photography",
+        "MA Espace & Comm (CV-AI)": "Creative Communicat ion for cultural Heritage",
+        "MA Bijou Mode Accessoire": "Fashion Design/ Costume Design/ Product Design"
+      }
+    ],
+    "latitude": "",
+    "longitude": "",
+    "adresse": "",
+    "mailrelationsinternationnals": "",
+    "responsable": "",
+    "téléphone": "",
+    "urlerasmus": "",
+    "urlsiteécole": ""
+  },
+  {
+    "pays": "Japon",
+    "ville": "Kyoto",
+    "nomécole": "Kyoto University of Art and Design",
+    "complémentnomécole": "KUAD",
+    "filières": "A & D",
+    "nombredeplacessemestre": "1 BA",
+    "commentairesOUT": "",
+    "fillière": [
+      {
+        "BA AV": "Fine Arts",
+        "BA CV": "Information Design (Graphic Design/ Visual Communicat ion/ Illustration/ Media Content)",
+        "BA Design Produit, Mode, Bij & acc": "Fashion Design/ Product Design",
+        "BA AI": "Interior Design/ Spatial Design",
+        "Cinéma": "Film Production",
+        "MASTER AV": "Fine Arts",
+        "MA Media Design": "Game Design",
+        "MA Espace & Comm (CV-AI)": "Information Design (Graphic Design/ Visual Communicat ion/ Illustration/ Media Content)",
+        "MA Architecture Intérieure": "Interior Design",
+        "MA Bijou Mode Accessoire": "Product Design"
+      }
+    ],
+    "latitude": "",
+    "longitude": "",
+    "adresse": "",
+    "mailrelationsinternationnals": "",
+    "responsable": "",
+    "téléphone": "",
+    "urlerasmus": "",
+    "urlsiteécole": ""
+  },
+  {
+    "pays": "Japon",
+    "ville": "Kyoto",
+    "nomécole": "Kyoto Institute of Technology",
+    "complémentnomécole": "KIT",
+    "filières": "Design & Architecture",
+    "nombredeplacessemestre": "4 BA/MA/sem or 2 BA/MA full year",
+    "commentairesOUT": "",
+    "fillière": [
+      {
+        "BA AI": "Design & Architecture",
+        "MA Media Design": "Media Design",
+        "MA Espace & Comm (CV-AI)": "Programme à consulter",
+        "MA Architecture Intérieure": "Interior Design",
+        "MA Visual Knowledge": "Information Design"
+      }
+    ],
+    "latitude": "",
+    "longitude": "",
+    "adresse": "",
+    "mailrelationsinternationnals": "",
+    "responsable": "",
+    "téléphone": "",
+    "urlerasmus": "",
+    "urlsiteécole": ""
+  },
+  {
+    "pays": "Liban",
+    "ville": "Beirut",
+    "nomécole": "University of Balamand",
+    "complémentnomécole": "Académie Libanaise des Beaux-Arts, Université de Balamand, Ecole de cinéma et réalisation audiovisuelle",
+    "filières": "A & D",
+    "nombredeplacessemestre": "N/A",
+    "commentairesOUT": "Les échanges sortants vers cette école sont pour l'instant suspendus.",
+    "fillière": [
+      {
+        "BA AV": "Fine Arts",
+        "BA CV": "Graphic Design/ Computer graphics and interactive media",
+        "BA Design Produit, Mode, Bij & acc": "Fashion Design/ Product Design",
+        "BA AI": "Interior Architecture",
+        "Cinéma": "Audiovisual Creation/ Writing and Directing for Television and Digital Media",
+        "MASTER AV": "Fine Arts",
+        "MA Media Design": "Multimedia Creation/ Animation 2- 3D/ Computer Graphics and Interactive Media",
+        "MA Espace & Comm (CV-AI)": "Graphic Design and Publicity/ Illustration and Comics",
+        "MA Architecture Intérieure": "Interior Architecture",
+        "MA Bijou Mode Accessoire": "Global Design"
+      }
+    ],
+    "latitude": "",
+    "longitude": "",
+    "adresse": "",
+    "mailrelationsinternationnals": "",
+    "responsable": "",
+    "téléphone": "",
+    "urlerasmus": "",
+    "urlsiteécole": ""
+  },
+  {
+    "pays": "Mexique",
+    "ville": "Mexico City",
+    "nomécole": "Escuela Nacional de Pintura y Escultura \"La Esmeralda\"",
+    "complémentnomécole": "La Esmeralda",
+    "filières": "A",
+    "nombredeplacessemestre": "3-4 students / year",
+    "commentairesOUT": "",
+    "fillière": [
+      {
+        "BA AV": "Fine Arts"
+      }
+    ],
+    "latitude": "",
+    "longitude": "",
+    "adresse": "",
+    "mailrelationsinternationnals": "",
+    "responsable": "",
+    "téléphone": "",
+    "urlerasmus": "",
+    "urlsiteécole": ""
+  },
+  {
+    "pays": "Norvège",
+    "ville": "Bergen",
+    "nomécole": "Universitetet i Bergen",
+    "complémentnomécole": "UiB - University of Bergen",
+    "filières": "A & D",
+    "nombredeplacessemestre": "2 BA / MA",
+    "commentairesOUT": "",
+    "fillière": [
+      {
+        "BA AV": "Fine Arts",
+        "BA CV": "Visual Communicat ion",
+        "BA AI": "Furniture Design and Interior Architecture",
+        "MASTER AV": "Fine Arts",
+        "MA Media Design": "MA Design Interdiscipli nary",
+        "MA Espace & Comm (CV-AI)": "MA Design Interdiscipli nary",
+        "MA Architecture Intérieure": "MA Design Interdiscipli nary",
+        "MA Bijou Mode Accessoire": "MA Design Interdiscipli nary"
+      }
+    ],
+    "latitude": "",
+    "longitude": "",
+    "adresse": "",
+    "mailrelationsinternationnals": "",
+    "responsable": "",
+    "téléphone": "",
+    "urlerasmus": "",
+    "urlsiteécole": ""
+  },
+  {
+    "pays": "Nouvelle- Zélande",
+    "ville": "Dunedin",
+    "nomécole": "Otago Polytechnic",
+    "complémentnomécole": "",
+    "filières": "A & D",
+    "nombredeplacessemestre": "2 BA / MA",
+    "commentairesOUT": "Uniquement 1 place disponible par semestre.",
+    "fillière": [
+      {
+        "BA AV": "Ceramics/ Visual Arts/ Digital Media and photography",
+        "BA CV": "Communicat ion Design/ Digital Media/ Game Design",
+        "BA Design Produit, Mode, Bij & acc": "Fashion Design/ Product Design/ Jewellery and Blacksmithin g",
+        "BA AI": "Interior Architecture",
+        "MASTER AV": "Fine Arts/ Visual Arts",
+        "MA Media Design": "MA Design Interdiscipli nary",
+        "MA Espace & Comm (CV-AI)": "MA Design Interdiscipli nary",
+        "MA Architecture Intérieure": "MA Design Interdiscipli nary",
+        "MA Bijou Mode Accessoire": "MA Design Interdiscipli nary"
+      }
+    ],
+    "latitude": "",
+    "longitude": "",
+    "adresse": "",
+    "mailrelationsinternationnals": "",
+    "responsable": "",
+    "téléphone": "",
+    "urlerasmus": "",
+    "urlsiteécole": ""
+  },
+  {
+    "pays": "Pays-Bas",
+    "ville": "Eindhoven",
+    "nomécole": "Design Academy Eindhoven",
+    "complémentnomécole": "",
+    "filières": "A & D",
+    "nombredeplacessemestre": "2 BA",
+    "commentairesOUT": "Master peuvent postuler en BA. Les programmes d'études sont organisés par projets et non par filières.",
+    "fillière": [
+      {
+        "BA CV": "Multipdiscip linary program",
+        "BA Design Produit, Mode, Bij & acc": "Multipdiscip linary program",
+        "BA AI": "Multipdiscip linary program",
+        "MA Media Design": "Integration in BA",
+        "MA Espace & Comm (CV-AI)": "Integration in BA",
+        "MA Architecture Intérieure": "Integration in BA",
+        "MA Bijou Mode Accessoire": "Integration in BA",
+        "MA Visual Knowledge": "Integration in BA"
+      }
+    ],
+    "latitude": "",
+    "longitude": "",
+    "adresse": "",
+    "mailrelationsinternationnals": "",
+    "responsable": "",
+    "téléphone": "",
+    "urlerasmus": "",
+    "urlsiteécole": ""
+  },
+  {
+    "pays": "Pologne",
+    "ville": "Warsaw",
+    "nomécole": "Academy of Fine Arts in Warszaw",
+    "complémentnomécole": "ASP",
+    "filières": "A & D",
+    "nombredeplacessemestre": "2 BA",
+    "commentairesOUT": "",
+    "fillière": [
+      {
+        "BA AV": "Fine Arts (Painting/ Graphic Arts/ Sculpture)",
+        "BA CV": "Media art",
+        "BA Design Produit, Mode, Bij & acc": "Clothing design and its contexts / Product, space and message design",
+        "BA AI": "Interior Design",
+        "MASTER AV": "Fine Arts (Painting/ Graphic Arts/ Sculpture)",
+        "MA Espace & Comm (CV-AI)": "Graphic Design",
+        "MA Architecture Intérieure": "Interior Design/ Scenography",
+        "MA Bijou Mode Accessoire": "Fashion Design/ Product Design"
+      }
+    ],
+    "latitude": "",
+    "longitude": "",
+    "adresse": "",
+    "mailrelationsinternationnals": "",
+    "responsable": "",
+    "téléphone": "",
+    "urlerasmus": "",
+    "urlsiteécole": ""
+  },
+  {
+    "pays": "Portugal",
+    "ville": "Porto",
+    "nomécole": "Universidade Católica Portuguesa | Porto",
+    "complémentnomécole": "UCP Porto",
+    "filières": "Fine Arts / Cinéma",
+    "nombredeplacessemestre": "2 BA",
+    "commentairesOUT": "",
+    "fillière": [
+      {
+        "BA AV": "Fine Arts",
+        "Cinéma": "Cinéma"
+      }
+    ],
+    "latitude": "",
+    "longitude": "",
+    "adresse": "",
+    "mailrelationsinternationnals": "",
+    "responsable": "",
+    "téléphone": "",
+    "urlerasmus": "",
+    "urlsiteécole": ""
+  },
+  {
+    "pays": "Portugal",
+    "ville": "Lisbon",
+    "nomécole": "Instituto Politecnico de Lisboa",
+    "complémentnomécole": "Escola Superior de Teatro e Cinema",
+    "filières": "Cinema",
+    "nombredeplacessemestre": "2 BA",
+    "commentairesOUT": "",
+    "fillière": [
+      {
+        "Cinéma": "Cinéma"
+      }
+    ],
+    "latitude": "",
+    "longitude": "",
+    "adresse": "",
+    "mailrelationsinternationnals": "",
+    "responsable": "",
+    "téléphone": "",
+    "urlerasmus": "",
+    "urlsiteécole": ""
+  },
+  {
+    "pays": "République Tchèque",
+    "ville": "Prague",
+    "nomécole": "Vysoká Skola Umelecko- Prumyslová v Praze",
+    "complémentnomécole": "UMPRUM - Academy of Arts, Architecture and Design in Prague",
+    "filières": "A & D",
+    "nombredeplacessemestre": "2 BA / MA",
+    "commentairesOUT": "Ecole en travaux jusqu'en 2027. Echanges toujours possibles mais pas dans les infrastructures habituelles",
+    "fillière": [
+      {
+        "BA AV": "Fine Arts",
+        "BA CV": "Illustration and Graphics/ Graphics and New Media/ Typography and Illustration/ Graphic Design/ Animation and Film",
+        "BA Design Produit, Mode, Bij & acc": "Fashion Design/ Textile/ Fashion and Footwear/ Product Design/ Industrial Design",
+        "BA AI": "Furniture and Interior Design",
+        "MASTER AV": "Fine Arts",
+        "MA Espace & Comm (CV-AI)": "Illustration and Graphics/ Graphics and New Media/ Typography and Illustration/ Graphic Design/ Animation and Film",
+        "MA Architecture Intérieure": "Furniture and Interior Design",
+        "MA Bijou Mode Accessoire": "Fashion Design/ Textile/ Fashion and Footwear/ Product Design/ Industrial Design"
+      }
+    ],
+    "latitude": "",
+    "longitude": "",
+    "adresse": "",
+    "mailrelationsinternationnals": "",
+    "responsable": "",
+    "téléphone": "",
+    "urlerasmus": "",
+    "urlsiteécole": ""
+  },
+  {
+    "pays": "Roumanie",
+    "ville": "Bucharest",
+    "nomécole": "Universitatea Nationala de Arte (U.N.A.) / National University of Arts Bucharest",
+    "complémentnomécole": "Universitatea Nationala de Arte (U.N.A.) / National University of Arts Bucharest",
+    "filières": "A & D",
+    "nombredeplacessemestre": "2 BA / 1 MA",
+    "commentairesOUT": "",
+    "fillière": [
+      {
+        "BA AV": "Painting/ Sculpture/ Computerise d photo- video image processing/ Ceramics, Glass, Metal/ Mural Art",
+        "BA CV": "Graphic Design",
+        "BA Design Produit, Mode, Bij & acc": "Fashion Design/ Textile Design and Art",
+        "BA AI": "Scenography",
+        "MASTER AV": "Painting/ Sculpture/ Computerise d photo- video image processing/ Ceramics, Glass, Metal/ Mural Art",
+        "MA Espace & Comm (CV-AI)": "Graphic Design",
+        "MA Architecture Intérieure": "Scenography",
+        "MA Bijou Mode Accessoire": "Fashion Design/ Textile Design and Art"
+      }
+    ],
+    "latitude": "",
+    "longitude": "",
+    "adresse": "",
+    "mailrelationsinternationnals": "",
+    "responsable": "",
+    "téléphone": "",
+    "urlerasmus": "",
+    "urlsiteécole": ""
+  },
+  {
+    "pays": "Sénégal",
+    "ville": "Dakar",
+    "nomécole": "SUP'IMAX Institut Supérieur des Arts et Métiers du Numérique",
+    "complémentnomécole": "SUPIMAX",
+    "filières": "",
+    "nombredeplacessemestre": "variable- discutable",
+    "commentairesOUT": "",
+    "fillière": [
+      {
+        "BA CV": "Graphic Design/ Digital Communicat ion",
+        "MA Espace & Comm (CV-AI)": "Graphic Design/ Digital Communicat ion"
+      }
+    ],
+    "latitude": "",
+    "longitude": "",
+    "adresse": "",
+    "mailrelationsinternationnals": "",
+    "responsable": "",
+    "téléphone": "",
+    "urlerasmus": "",
+    "urlsiteécole": ""
+  },
+  {
+    "pays": "Singapour",
+    "ville": "Singapore",
+    "nomécole": "Lasalle College of Arts",
+    "complémentnomécole": "Lasalle College of Arts",
+    "filières": "Art & Design",
+    "nombredeplacessemestre": "2 BA",
+    "commentairesOUT": "",
+    "fillière": [
+      {
+        "BA AV": "Fine Arts",
+        "BA CV": "Design Communicat ion",
+        "BA Design Produit, Mode, Bij & acc": "Fashion Design and Textile/ Product Design",
+        "BA AI": "Interior Design",
+        "Cinéma": "Film"
+      }
+    ],
+    "latitude": "",
+    "longitude": "",
+    "adresse": "",
+    "mailrelationsinternationnals": "",
+    "responsable": "",
+    "téléphone": "",
+    "urlerasmus": "",
+    "urlsiteécole": ""
+  },
+  {
+    "pays": "Slovaquie",
+    "ville": "Bratislava",
+    "nomécole": "Academy of Fine Arts and Design Bratislava",
+    "complémentnomécole": "",
+    "filières": "A & D",
+    "nombredeplacessemestre": "2 BA/MA",
+    "commentairesOUT": "",
+    "fillière": [
+      {
+        "BA AV": "Painting/ Sculpture, Object, Installation/ Printmaking and Other Media",
+        "BA CV": "Graphic Design/ Visual Communicat ion",
+        "BA Design Produit, Mode, Bij & acc": "Fashion Design/ Textile Design/ Fibre Art/ Applied Art (Jewellery)/ Industrial Design",
+        "BA AI": "Interior Design",
+        "MASTER AV": "Painting/ Sculpture, Object, Installation/ Printmaking and Other Media",
+        "MA Media Design": "Intermedia",
+        "MA Espace & Comm (CV-AI)": "Graphic Design/ Visual Communicat ion",
+        "MA Architecture Intérieure": "Interior Design",
+        "MA Bijou Mode Accessoire": "Fashion Design/ Textile Design/ Fibre Art"
+      }
+    ],
+    "latitude": "",
+    "longitude": "",
+    "adresse": "",
+    "mailrelationsinternationnals": "",
+    "responsable": "",
+    "téléphone": "",
+    "urlerasmus": "",
+    "urlsiteécole": ""
+  },
+  {
+    "pays": "Suède",
+    "ville": "Stockholm",
+    "nomécole": "Konstfack",
+    "complémentnomécole": "Konstfack University College of Arts, Crafts and Design",
+    "filières": "A BA + MA D BA only",
+    "nombredeplacessemestre": "2 BA / MA",
+    "commentairesOUT": "",
+    "fillière": [
+      {
+        "BA AV": "Fine Arts/ Ceramics and Glass",
+        "BA CV": "Graphic Design and Illustration",
+        "BA Design Produit, Mode, Bij & acc": "Textile/ Jewellery and Corpus/ Industrial Design",
+        "BA AI": "Interior Architecture and Furniture Design",
+        "MASTER AV": "Fine Arts",
+        "MA Espace & Comm (CV-AI)": "(Visual Communicat ion)",
+        "MA Architecture Intérieure": "(MA Spatial Design)",
+        "MA Bijou Mode Accessoire": "(MA Craft! (Ceramics, Glass, Metal, Jewellery and Corpus))"
+      }
+    ],
+    "latitude": "",
+    "longitude": "",
+    "adresse": "",
+    "mailrelationsinternationnals": "",
+    "responsable": "",
+    "téléphone": "",
+    "urlerasmus": "",
+    "urlsiteécole": ""
+  },
+  {
+    "pays": "Suisse",
+    "ville": "Basel",
+    "nomécole": "FHNW Fachhochschule Nordwestschweiz",
+    "complémentnomécole": "FHNW - Academy of Art and Design",
+    "filières": "A & D",
+    "nombredeplacessemestre": "2 BA / MA",
+    "commentairesOUT": "",
+    "fillière": [
+      {
+        "BA AV": "Fine Arts",
+        "BA CV": "Visual Communicat ion and Digital Spaces",
+        "BA Design Produit, Mode, Bij & acc": "Fashion Design/ Industrial Design",
+        "BA AI": "Interior Architecture and Scenography",
+        "MASTER AV": "Fine Arts",
+        "MA Media Design": "Masterstudi o Experimenta l Design",
+        "MA Espace & Comm (CV-AI)": "Digital Communicat ion Environnem ents",
+        "MA Architecture Intérieure": "Masterstudi o Scenography",
+        "MA Bijou Mode Accessoire": "Masterstudi o Fashion Design/ Masterstudi o Industrial Design"
+      }
+    ],
+    "latitude": "",
+    "longitude": "",
+    "adresse": "",
+    "mailrelationsinternationnals": "",
+    "responsable": "",
+    "téléphone": "",
+    "urlerasmus": "",
+    "urlsiteécole": ""
+  },
+  {
+    "pays": "Suisse",
+    "ville": "Bern",
+    "nomécole": "Bern University of Applied Sciences",
+    "complémentnomécole": "Haute école des arts de Berne (HKB)",
+    "filières": "A & D",
+    "nombredeplacessemestre": "2 BA / MA",
+    "commentairesOUT": "",
+    "fillière": [
+      {
+        "BA AV": "Fine Arts / Literary Writing / Music and Movement",
+        "BA CV": "Visual Communicat ion / Multimedia Production",
+        "MASTER AV": "Art Education/ Contempora ry Arts Practice",
+        "MA Espace & Comm (CV-AI)": "Design"
+      }
+    ],
+    "latitude": "",
+    "longitude": "",
+    "adresse": "",
+    "mailrelationsinternationnals": "",
+    "responsable": "",
+    "téléphone": "",
+    "urlerasmus": "",
+    "urlsiteécole": ""
+  },
+  {
+    "pays": "Suisse",
+    "ville": "Lugano",
+    "nomécole": "Scuola universitaria professionale della Svizzera italiana (SUPSI)",
+    "complémentnomécole": "SUPSI - University of Applied Sciences and arts of Southern Switzerland",
+    "filières": "Interior architecture, Visual Communication and Media Design",
+    "nombredeplacessemestre": "2 BA / MA",
+    "commentairesOUT": "",
+    "fillière": [
+      {
+        "BA CV": "Visual Communicat ion",
+        "BA AI": "Interior Architecture / Architecture",
+        "MA Media Design": "Master Interaction Design"
+      }
+    ],
+    "latitude": "",
+    "longitude": "",
+    "adresse": "",
+    "mailrelationsinternationnals": "",
+    "responsable": "",
+    "téléphone": "",
+    "urlerasmus": "",
+    "urlsiteécole": ""
+  },
+  {
+    "pays": "Suisse",
+    "ville": "Lucerne",
+    "nomécole": "Hochschule Luzern",
+    "complémentnomécole": "Lucerne University of Applied Sciences and Arts / Lucerne School of Art and Design",
+    "filières": "A & D",
+    "nombredeplacessemestre": "2 BA / MA",
+    "commentairesOUT": "",
+    "fillière": [
+      {
+        "BA CV": "Graphic Design/ Illustration Fiction and NonFiction/ Animation/ Camera Arts/ Data Design and Art/ Digital Ideation",
+        "BA Design Produit, Mode, Bij & acc": "Textile Design/ XS Jewellery/ Object Design",
+        "BA AI": "Spatial Design",
+        "Cinéma": "Video (Documenta ry, Video Essays)",
+        "MASTER AV": "Fine Arts",
+        "MA Media Design": "Digital Ideation",
+        "MA Espace & Comm (CV-AI)": "Check their program offer",
+        "MA Architecture Intérieure": "Check their program offer",
+        "MA Bijou Mode Accessoire": "Check their program offer"
+      }
+    ],
+    "latitude": "",
+    "longitude": "",
+    "adresse": "",
+    "mailrelationsinternationnals": "",
+    "responsable": "",
+    "téléphone": "",
+    "urlerasmus": "",
+    "urlsiteécole": ""
+  },
+  {
+    "pays": "Suisse",
+    "ville": "Zurich",
+    "nomécole": "Zürcher Hochschule der Künste",
+    "complémentnomécole": "ZHdK",
+    "filières": "A & D",
+    "nombredeplacessemestre": "2 BA / MA",
+    "commentairesOUT": "",
+    "fillière": [
+      {
+        "BA AV": "Fine Arts",
+        "BA CV": "Visual Communicat ion/ Interaction Design",
+        "BA Design Produit, Mode, Bij & acc": "Industrial Design",
+        "Cinéma": "Film/ Film, Production Design",
+        "MASTER AV": "Fine Arts",
+        "MA Media Design": "Interaction Design/ Game Design",
+        "MA Espace & Comm (CV-AI)": "Visual Communicat ion",
+        "MA Bijou Mode Accessoire": "Industrial Design"
+      }
+    ],
+    "latitude": "",
+    "longitude": "",
+    "adresse": "",
+    "mailrelationsinternationnals": "",
+    "responsable": "",
+    "téléphone": "",
+    "urlerasmus": "",
+    "urlsiteécole": ""
+  },
+  {
+    "pays": "USA",
+    "ville": "New York",
+    "nomécole": "School of Visual Arts New- York",
+    "complémentnomécole": "OK",
+    "filières": "A & D",
+    "nombredeplacessemestre": "2 ou + selon accord",
+    "commentairesOUT": "Uniquement 1 place disponible par semestre. Master peuvent postuler en BA / Niveau de langue requis au moment de la candidature: TOEFL, minimum 80 IELTS, minimum 6.5 Pearson's PTE, minimum 53 Duolingo English Test: minimum 115 Cambridge English Exam: minimum 176 Attention, demande de preuve de moyens financiers de 18'000 dollars pour le visa",
+    "fillière": [
+      {
+        "BA AV": "Fine Arts",
+        "BA CV": "Design (Graphic Design, Motion Graphics, Interaction Design, 3D Design)/ Illustration/ Comics",
+        "BA AI": "Interior Design: Built Environment s",
+        "Cinéma": "Film",
+        "MASTER AV": "Fine Arts",
+        "MA Media Design": "Interaction Design",
+        "MA Espace & Comm (CV-AI)": "Design (Graphic Design, Motion Graphics, Interaction Design, 3D Design)/ Illustration as Visual Essay",
+        "MA Bijou Mode Accessoire": "Product Design"
+      }
+    ],
+    "latitude": "",
+    "longitude": "",
+    "adresse": "",
+    "mailrelationsinternationnals": "",
+    "responsable": "",
+    "téléphone": "",
+    "urlerasmus": "",
+    "urlsiteécole": ""
+  },
+  {
+    "pays": "USA",
+    "ville": "Providence",
+    "nomécole": "Rhode Island School of Design",
+    "complémentnomécole": "RISD",
+    "filières": "A & D",
+    "nombredeplacessemestre": "2 BA / MA",
+    "commentairesOUT": "Attention, demande de preuve de moyens financiers de 18'000 dollars pour le visa",
+    "fillière": [
+      {
+        "BA AV": "Ceramics / Painting / Sculpture",
+        "BA CV": "Graphic Design / Illustration",
+        "BA Design Produit, Mode, Bij & acc": "Apparel Design / Industrial Design / Jewelry + Metalsmithi ng",
+        "BA AI": "Architecture / Interior Architecture",
+        "Cinéma": "Film, Animation & video",
+        "MASTER AV": "Ceramics / Glass / Painting / Photography / Printmaking / Sculpture",
+        "MA Media Design": "Digital + Media / Graphic Design / Illustration",
+        "MA Architecture Intérieure": "Architecture / Interior Architecture / Landscape Architecture",
+        "MA Bijou Mode Accessoire": "Furniture Design / Industrial Design / Jewelry + Metalsmithi ng / Textiles",
+        "MA Watch Design": "Drawing / MA Design Engineering / MA Global Arts & Culture / MA Nature- Culture- Sustainabilit y / MA Teaching + Learning in Art + Design",
+        "MA Visual Knowledge": "Drawing / MA Design Engineering / MA Global Arts & Culture / MA Nature- Culture- Sustainabilit y / MA Teaching + Learning in Art + Design"
+      }
+    ],
+    "latitude": "",
+    "longitude": "",
+    "adresse": "",
+    "mailrelationsinternationnals": "",
+    "responsable": "",
+    "téléphone": "",
+    "urlerasmus": "",
+    "urlsiteécole": ""
+  },
+  {
+    "pays": "USA",
+    "ville": "Sarasota",
+    "nomécole": "Ringling College of Art and Design",
+    "complémentnomécole": "",
+    "filières": "A & D",
+    "nombredeplacessemestre": "2 BA / MA",
+    "commentairesOUT": "Les étudiant-e-x-s Master peuvent postuler dans les programmes BA Attention, demande de preuve de moyens financiers de 18'000 dollars pour le visa.",
+    "fillière": [
+      {
+        "BA AV": "Creative Writing; Fine Arts & Photography",
+        "BA CV": "Graphic Design; Visual studies; Illustration; Motion Design",
+        "Cinéma": "Enterteaine ment Design; Film",
+        "MASTER AV": "Bachelor Creative Writing; Fine Arts & Photography",
+        "MA Media Design": "Bachelor Graphic Design; Visual studies; Illustration; Motion Design"
+      }
+    ],
+    "latitude": "",
+    "longitude": "",
+    "adresse": "",
+    "mailrelationsinternationnals": "",
+    "responsable": "",
+    "téléphone": "",
+    "urlerasmus": "",
+    "urlsiteécole": ""
   }
 ]
