@@ -82,11 +82,14 @@ th, td {
   border-radius: 50%;                /* round. try: 0 (square), 50% 50% 50% 0 (drop) */
   box-shadow: 0 1px 3px rgb(0 0 0 / 0.4);
   print-color-adjust: exact;         /* keep the color when printing */
-  transition: scale 0.15s;
+  transition: width 0.15s, height 0.15s;
 }
 
+/* Bigger on hover. Change width and height, not transform or scale:
+   Leaflet uses transform to place the marker on the map. */
 .school-marker:hover {
-  scale: 1.4;
+  width: 20px;
+  height: 20px;
 }
 
 
